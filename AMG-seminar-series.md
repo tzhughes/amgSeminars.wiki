@@ -1,0 +1,52 @@
+The basic feat
+* One afternoon a month (Sept, Oct, Nov, Dec), probably wednesday.
+* Combined with lunch  from 1200 to 1230
+* Four talks: half an hour talk with 15 mins of questions and a little break each, ie 16 talks autumn 2013
+* Talks starting precisely at 1230, 1315, 1400, 1445 or some other exact times).
+* Compulsory attendence for MSc and PhD students
+* Slots allocated to groups and group leaders then nominate speakers from within their group
+* Number of slots per group proportional to group size
+* Groups can swap slots if allocated slot does not fit
+* **Taking place alternatively at Ullevål and Riks**
+* Presentations should be pedagogical in the sense that they should be understandable to **geneticists** outside the research group.
+
+Participating groups:
+* Djurovic
+* Undlien
+* Frengen (and Eiklid)
+* Lie (and Iversen)
+* Lyle
+* Hughes
+* Heimdal
+* Møller
+
+
+
+
+
+
+**September - week 39: 23-27th**
+* 1230:
+* 1315: 
+* 1400:
+* 1445:
+
+**October - week 44: 28 oct-1 nov**
+* 1230:
+* 1315: 
+* 1400:
+* 1445:
+
+
+**November - week 48: 25-29 nov**
+* 1230:
+* 1315: 
+* 1400:
+* 1445:
+
+
+**December - week 51: 16-20 dec**
+* 1230:
+* 1315: 
+* 1400:
+* 1445:
