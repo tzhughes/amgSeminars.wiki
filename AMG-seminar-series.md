@@ -1,6 +1,6 @@
-The basic feat
+The basic organisation of the seminar series:
 * One afternoon a month (Sept, Oct, Nov, Dec), probably wednesday.
-* Combined with lunch  from 1200 to 1230
+* Combined with lunch from 1200 to 1230
 * Four talks: half an hour talk with 15 mins of questions and a little break each, ie 16 talks autumn 2013
 * Talks starting precisely at 1230, 1315, 1400, 1445 or some other exact times).
 * Compulsory attendence for MSc and PhD students
@@ -26,19 +26,21 @@ Participating groups:
 
 
 **September - week 39: 23-27th**
+* 1200: lunch
 * 1230:
 * 1315: 
 * 1400:
 * 1445:
 
 **October - week 44: 28 oct-1 nov**
+* 1200: lunch
 * 1230:
 * 1315: 
 * 1400:
 * 1445:
 
-
 **November - week 48: 25-29 nov**
+* 1200: lunch
 * 1230:
 * 1315: 
 * 1400:
@@ -46,6 +48,7 @@ Participating groups:
 
 
 **December - week 51: 16-20 dec**
+* 1200: lunch
 * 1230:
 * 1315: 
 * 1400:
