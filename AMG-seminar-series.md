@@ -20,10 +20,7 @@ Participating groups:
 * Heimdal
 * Møller
 
-
-
-
-
+# Autumn 2013
 
 **September - week 39: 23-27th**
 * 1200: lunch
