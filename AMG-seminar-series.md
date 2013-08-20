@@ -9,6 +9,7 @@ The basic organisation of the seminar series:
 * Groups can swap slots if allocated slot does not fit
 * **Taking place alternatively at Ullevål and Riks**
 * Presentations should be pedagogical in the sense that they should be understandable to **geneticists** outside the research group.
+* **Speakers to fill in the title of their talk on this page by the monday morning preceeding the talk.** 
 
 Participating groups:
 * Djurovic
