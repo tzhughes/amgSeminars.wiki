@@ -1,3 +1,6 @@
+![splashscreenamg_small](https://f.cloud.github.com/assets/2466832/999506/c62e7e9e-0a31-11e3-8a33-4cac47c58bb7.jpg)
+
+
 The basic organisation of the seminar series:
 * One afternoon a month (Sept, Oct, Nov, Dec), probably wednesday.
 * Combined with lunch from 1200 to 1230
