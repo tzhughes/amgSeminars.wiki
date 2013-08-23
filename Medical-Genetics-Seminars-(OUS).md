@@ -13,6 +13,7 @@ To everybody:
 * Talks starting precisely at 1230, 1315, 1400, 1445 (or some other exact times).
 * Compulsory attendance for everybody in FoU - for the talks, not the lunch :)
 * **Important**: we are going to **try** to alternate between Ullevål and Riks. The first wednesday will be at Ullevål.
+* Absolutely no coffee making during talks. Get your brew at lunch or in the breaks between the talks.
 
 # Autumn 2013
 
