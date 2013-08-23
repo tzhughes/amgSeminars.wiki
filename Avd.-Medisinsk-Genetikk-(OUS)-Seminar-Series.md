@@ -1,8 +1,7 @@
-
 To group leaders:
 * Slots allocated to groups and group leaders then nominate speakers from within their group
 * Number of slots per group proportional to group size
-* Groups can swap slots if allocated slot does not fit
+* Groups can swap slots if allocated slot does not fit (you can do this by editing this page, you will probably need a github account)
 
 To speakers:
 * Half an hour talk with 15 mins of questions and a little break
@@ -14,19 +13,6 @@ To everybody:
 * Talks starting precisely at 1230, 1315, 1400, 1445 or some other exact times).
 * Compulsory attendance for everybody in FoU - for the talks, not the lunch :)
 * **Important**: we are going to **try** to alternate between Ullevål and Riks. The first wednesday will be at Ullevål.
-
-
-
-
-Participating groups:
-* Djurovic
-* Undlien
-* Frengen (and Eiklid)
-* Lie (and Iversen)
-* Lyle
-* Hughes
-* Heimdal
-* Møller
 
 # Autumn 2013
 
@@ -46,13 +32,14 @@ Wednesday the **30th of October** (week 44) **@Riks (tentatively)**
 
 Wednesday the **27th of November** (week 48) **Ullevål**
 * 1200: lunch
-* 1230:
-* 1315: 
-* 1400:
-* 1445:
+* 1230: Djurovic
+* 1315: Undlien
+* 1400: Frengen
+* 1445: Lie
 
 
 Wednesday the **18th of December** (week 51) **@Riks** tentatively
+**Slots not yet allocated as Nina is investigating the possibility of a guest speaker**
 * 1200: lunch
 * 1230:
 * 1315: 
