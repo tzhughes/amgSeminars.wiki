@@ -38,7 +38,7 @@ Wednesday the **27th of November** (week 48) **Ullevål**
 * 1445: Lie
 
 
-Wednesday the **18th of December** (week 51) **@Riks** tentatively
+Wednesday the **18th of December** (week 51) **@Riks** tentatively  
 **Slots not yet allocated as Nina is investigating the possibility of a guest speaker**
 * 1200: lunch
 * 1230:
