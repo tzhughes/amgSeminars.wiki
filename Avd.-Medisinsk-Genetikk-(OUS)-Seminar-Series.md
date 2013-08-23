@@ -26,21 +26,21 @@ Participating groups:
 
 # Autumn 2013
 
-**September - week 39: 23-27th**
+Wednesday the **25th of September** (week 39) **@Ullevål**
 * 1200: lunch
 * 1230:
 * 1315: 
 * 1400:
 * 1445:
 
-**October - week 44: 28 oct-1 nov**
+Wednesday the **30th of October** (week 44) **@Riks (tentatively)**
 * 1200: lunch
 * 1230:
 * 1315: 
 * 1400:
 * 1445:
 
-**November - week 48: 25-29 nov**
+Wednesday the **27th of November** (week 48) **Ullevål**
 * 1200: lunch
 * 1230:
 * 1315: 
@@ -48,7 +48,7 @@ Participating groups:
 * 1445:
 
 
-**December - week 51: 16-20 dec**
+Wednesday the **18th of December** (week 51) **@Riks** tentatively
 * 1200: lunch
 * 1230:
 * 1315: 
