@@ -6,7 +6,7 @@ The basic organisation of the seminar series:
 * Combined with lunch from 1200 to 1230
 * Four talks: half an hour talk with 15 mins of questions and a little break each, ie 16 talks autumn 2013
 * Talks starting precisely at 1230, 1315, 1400, 1445 or some other exact times).
-* Compulsory attendence for MSc and PhD students
+* Compulsory attendence for everybody in FoU
 * Slots allocated to groups and group leaders then nominate speakers from within their group
 * Number of slots per group proportional to group size
 * Groups can swap slots if allocated slot does not fit
