@@ -6,7 +6,7 @@ To group leaders:
 To speakers:
 * Half an hour talk + 15 mins of questions and a little break
 * Presentations should be pedagogical in the sense that they should be understandable to **geneticists** outside the research group.
-* **Speakers to fill in the title of their talk on this page by the monday morning preceeding the talk.** You do this registering for GitHub (takes 20 secs) by clicking the "edit" and writing in the title and clicking "save".
+* **Speakers to fill in the title of their talk on this page by the monday morning preceeding the talk.** You do this by first registering for GitHub (takes 20 secs), then by clicking the "edit" and writing in the title and clicking "save".
 
 To everybody:
 * Lunch from 1200 to 1230 (we will try to organise something nice like wienerbrød or fruit)
