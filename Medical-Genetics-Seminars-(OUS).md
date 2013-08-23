@@ -46,5 +46,3 @@ Wednesday the **18th of December** (week 51) **@Riks** tentatively
 * 1400:
 * 1445:
 
-
-![splashscreenamg_small](https://f.cloud.github.com/assets/2466832/999506/c62e7e9e-0a31-11e3-8a33-4cac47c58bb7.jpg)
