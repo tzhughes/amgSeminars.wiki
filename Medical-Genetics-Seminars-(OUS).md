@@ -10,7 +10,7 @@ To speakers:
 
 To everybody:
 * Lunch from 1200 to 1230 (we will try to organise something nice like wienerbrød or fruit)
-* Talks starting precisely at 1230, 1315, 1400, 1445 or some other exact times).
+* Talks starting precisely at 1230, 1315, 1400, 1445 (or some other exact times).
 * Compulsory attendance for everybody in FoU - for the talks, not the lunch :)
 * **Important**: we are going to **try** to alternate between Ullevål and Riks. The first wednesday will be at Ullevål.
 
