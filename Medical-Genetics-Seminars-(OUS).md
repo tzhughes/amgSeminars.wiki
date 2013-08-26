@@ -47,5 +47,5 @@ Wednesday the **18th of December** (week 51) **@Riks** tentatively
 * 1400:
 * 1445:
 
-How to get to the [Clinical Department](http://goo.gl/maps/VHp1B) 
-
+How to get to the Clinical Department [(more details)](http://goo.gl/maps/VHp1B) 
+![screen shot 2013-08-26 at 09 33 51](https://f.cloud.github.com/assets/2466832/1024329/f98f3a3c-0e21-11e3-8b59-57e0233bcf1b.png)
