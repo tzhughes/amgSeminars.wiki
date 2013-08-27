@@ -40,12 +40,12 @@ Wednesday the **27th of November** (week 48) **Ullevål**
 
 
 Wednesday the **18th of December** (week 51) **@Riks** tentatively  
-**Slots not yet allocated as Nina is investigating the possibility of a guest speaker**
+**Nina Iversen has invited Prof John Bjarne Hansen from UiT to talk about a HTS project on blood clotting**
 * 1200: lunch
-* 1230:
-* 1315: 
-* 1400:
-* 1445:
+* 1230: Mari Tinholt
+* 1315: Prof John Bjarne Hansen
+* 1400: Summary of High Through-put sequencing at AMG (projects and pipelines)
+* 1445: Lyle group
 
 # How to travel between the two sites
 
