@@ -1,19 +1,5 @@
-To group leaders:
-* Slots allocated to groups and group leaders then nominate speakers from within their group
-* Number of slots per group proportional to group size
-* Groups can swap slots if allocated slot does not fit (you can do this by editing this page, you will need a github account)
 
-To speakers:
-* Half an hour talk + 15 mins of questions and a little break
-* Presentations should be pedagogical in the sense that they should be understandable to **geneticists** outside the research group.
-* **Speakers to fill in the title of their talk on this page by the monday morning preceeding the talk.** You do this by first registering for GitHub (takes 20 secs), then by clicking the "edit" and writing in the title and clicking "save".
-
-To everybody:
-* Lunch from 1200 to 1230 (we will try to organise something nice like wienerbrød or fruit)
-* Talks starting precisely at 1230, 1315, 1400, 1445 (or some other exact times).
-* Compulsory attendance for everybody in FoU - for the talks, not the lunch :)
-* **Important**: we are going to **try** to alternate between Ullevål and Riks. The first wednesday will be at Ullevål.
-* Absolutely no coffee making during talks. Get your brew at lunch or in the breaks between the talks.
+Don't forget to read the "How it works section".
 
 # Autumn 2013
 
@@ -46,6 +32,26 @@ Wednesday the **18th of December** (week 51) **@Ullevål** tentatively
 * 1315: [Prof John Bjarne Hansen - UiT](http://uit.no/ansatte/organisasjon/ansatte/person?p_document_id=41807&p_dimension_id=88116): Whole exome sequencing of >900 individuals provides insight into genetic architecture of venous thromboembolism
 * 1400: Summary of High Through-put sequencing at AMG (projects and pipelines)
 * 1445: Lyle group
+
+# How it works
+
+To group leaders:
+* Slots allocated to groups and group leaders then nominate speakers from within their group
+* Number of slots per group proportional to group size
+* Groups can swap slots if allocated slot does not fit (you can do this by editing this page, you will need a github account)
+
+To speakers:
+* Half an hour talk + 15 mins of questions and a little break
+* Presentations should be pedagogical in the sense that they should be understandable to **geneticists** outside the research group.
+* **Speakers to fill in the title of their talk on this page by the monday morning preceeding the talk.** You do this by first registering for GitHub (takes 20 secs), then by clicking the "edit" and writing in the title and clicking "save".
+
+To everybody:
+* Lunch from 1200 to 1230 (we will try to organise something nice like wienerbrød or fruit)
+* Talks starting precisely at 1230, 1315, 1400, 1445 (or some other exact times).
+* Compulsory attendance for everybody in FoU - for the talks, not the lunch :)
+* **Important**: we are going to **try** to alternate between Ullevål and Riks. The first wednesday will be at Ullevål.
+* Absolutely no coffee making during talks. Get your brew at lunch or in the breaks between the talks.
+
 
 # How to travel between the two sites
 
