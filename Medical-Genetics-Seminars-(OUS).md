@@ -25,10 +25,9 @@ Wednesday the **27th of November** (week 48) **Riks**
 
 
 Wednesday the **18th of December** (week 51) **@Ullevål**
-**Nina Iversen has invited Prof John Bjarne Hansen from UiT to talk about a HTS project on thrombogenesis**
 * 1200: lunch
 * 1230: Mari Tinholt (Lie/Iversen group)
-* 1315: [Prof John Bjarne Hansen - UiT](http://uit.no/ansatte/organisasjon/ansatte/person?p_document_id=41807&p_dimension_id=88116): Whole exome sequencing of >900 individuals provides insight into genetic architecture of venous thromboembolism
+* 1315: [Prof John Bjarne Hansen - UiT](http://uit.no/ansatte/organisasjon/ansatte/person?p_document_id=41807&p_dimension_id=88116): Whole exome sequencing of >900 individuals provides insight into genetic architecture of venous thromboembolism. **Host: Nina Iversen**
 * 1400: Summary of High Through-put sequencing at AMG (projects and pipelines)
 * 1445: Lyle group
 
