@@ -1,4 +1,4 @@
-Don't forget to read the "How it works section".
+Don't forget to read the "How it works section" further down on this page.
 
 ### Autumn 2013
 
