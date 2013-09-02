@@ -1,6 +1,6 @@
 Don't forget to read the "How it works section".
 
-## Autumn 2013
+### Autumn 2013
 
 Wednesday the **25th of September** (week 39) **@Ullevål**
 * 1200: lunch
@@ -32,7 +32,7 @@ Wednesday the **18th of December** (week 51) **@Ullevål** tentatively
 * 1400: Summary of High Through-put sequencing at AMG (projects and pipelines)
 * 1445: Lyle group
 
-## How it works
+### How it works
 
 To group leaders:
 * Slots allocated to groups and group leaders then nominate speakers from within their group
@@ -52,7 +52,7 @@ To everybody:
 * Absolutely no coffee making during talks. Get your brew at lunch or in the breaks between the talks.
 
 
-## How to travel between the two sites
+### How to travel between the two sites
 
 * The exact addresses are:
   * Seksjon for forskning og utvikling: Ullevål sykehus, bygg 25, nord enden, 2. etasje
