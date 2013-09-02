@@ -21,7 +21,7 @@ Wednesday the **27th of November** (week 48) **Riks**
 * 1230: Heimdal
 * 1315: Undlien
 * 1400: Frengen
-* 1445: Lie
+* 1445: Torbjørn Rognes (Department of Informatics UiO and Department of Microbiology OUS)
 
 
 Wednesday the **18th of December** (week 51) **@Ullevål** tentatively  
