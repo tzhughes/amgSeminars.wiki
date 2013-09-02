@@ -9,7 +9,7 @@ Wednesday the **25th of September** (week 39) **@Ullevål**
 * 1400: Frengen
 * 1445: Lie
 
-Wednesday the **30th of October** (week 44) **@Riks (tentatively)**
+Wednesday the **30th of October** (week 44) **@Riks**
 * 1200: lunch
 * 1230: Lyle
 * 1315: Hughes
@@ -24,7 +24,7 @@ Wednesday the **27th of November** (week 48) **Riks**
 * 1445: [Torbjørn Rognes (Department of Informatics UiO and Department of Microbiology OUS)](http://www.mn.uio.no/ifi/english/people/aca/torognes/)
 
 
-Wednesday the **18th of December** (week 51) **@Ullevål** tentatively  
+Wednesday the **18th of December** (week 51) **@Ullevål**
 **Nina Iversen has invited Prof John Bjarne Hansen from UiT to talk about a HTS project on thrombogenesis**
 * 1200: lunch
 * 1230: Mari Tinholt (Lie/Iversen group)
