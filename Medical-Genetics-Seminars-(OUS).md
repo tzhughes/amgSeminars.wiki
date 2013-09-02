@@ -31,15 +31,15 @@ Wednesday the **30th of October** (week 44) **@Riks (tentatively)**
 * 1400: Heimdal
 * 1445: Møller
 
-Wednesday the **27th of November** (week 48) **Ullevål**
+Wednesday the **27th of November** (week 48) **Riks**
 * 1200: lunch
-* 1230: Djurovic
+* 1230: Heimdal
 * 1315: Undlien
 * 1400: Frengen
 * 1445: Lie
 
 
-Wednesday the **18th of December** (week 51) **@Riks** tentatively  
+Wednesday the **18th of December** (week 51) **@Ullevål** tentatively  
 **Nina Iversen has invited Prof John Bjarne Hansen from UiT to talk about a HTS project on thrombogenesis**
 * 1200: lunch
 * 1230: Mari Tinholt (Lie/Iversen group)
