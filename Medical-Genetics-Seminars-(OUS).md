@@ -2,6 +2,8 @@ Don't forget to read the "How it works section" further down on this page.
 
 ### Autumn 2013
 
+--
+
 Wednesday the **25th of September** (week 39) **@Ullevål**
 * 1200: lunch in the seminar room on the second norwegian floor, bygg 25, north end
 * Seminars in the **red** auditorium on the first norwegian floor, bygg 25, north end
@@ -9,6 +11,8 @@ Wednesday the **25th of September** (week 39) **@Ullevål**
  * 1315: Undlien
  * 1400: Frengen
  * 1445: Lie
+
+--
 
 Wednesday the **30th of October** (week 44) **@Forskningsveien Klinisk seksjon**
 * 1200: lunch in the large meeting room
@@ -18,6 +22,8 @@ Wednesday the **30th of October** (week 44) **@Forskningsveien Klinisk seksjon**
  * 1400: Heimdal
  * 1445: Møller
 
+--
+
 Wednesday the **27th of November** (week 48) **@Forskningsveien Klinisk seksjon**
 * 1200: lunch in the large meeting room
 * Seminars in the large meeting room
@@ -26,6 +32,7 @@ Wednesday the **27th of November** (week 48) **@Forskningsveien Klinisk seksjon*
  * 1400: Frengen
  * 1445: [Torbjørn Rognes (Department of Informatics UiO and Department of Microbiology OUS)](http://www.mn.uio.no/ifi/english/people/aca/torognes/)
 
+--
 
 Wednesday the **11th of December** (week 50) **@Ullevål**
 * 1200: lunch in the seminar room on the second norwegian floor, bygg 25, north end
