@@ -3,11 +3,12 @@ Don't forget to read the "How it works section" further down on this page.
 ### Autumn 2013
 
 Wednesday the **25th of September** (week 39) **@Ullevål**
-* 1200: lunch
-* 1230: Djurovic
-* 1315: Undlien
-* 1400: Frengen
-* 1445: Lie
+* 1200: lunch in the seminar room on the second norwegian floor, bygg 25, north end
+* Seminars in the **red** auditorium on the first norwegian floor, bygg 25, north end
+ * 1230: Djurovic
+ * 1315: Undlien
+ * 1400: Frengen
+ * 1445: Lie
 
 Wednesday the **30th of October** (week 44) **@Riks**
 * 1200: lunch
@@ -25,11 +26,12 @@ Wednesday the **27th of November** (week 48) **Riks**
 
 
 Wednesday the **18th of December** (week 51) **@Ullevål**
-* 1200: lunch
-* 1230: Mari Tinholt (Lie/Iversen group)
-* 1315: [Prof John Bjarne Hansen - UiT](http://uit.no/ansatte/organisasjon/ansatte/person?p_document_id=41807&p_dimension_id=88116): Whole exome sequencing of >900 individuals provides insight into genetic architecture of venous thromboembolism. **Host: Nina Iversen**
-* 1400: Summary of High Through-put sequencing at AMG (projects and pipelines)
-* 1445: Lyle group
+* 1200: lunch in the seminar room on the second norwegian floor, bygg 25, north end
+* Seminars in the **green** auditorium on the first norwegian floor, bygg 25, north end
+ * 1230: Mari Tinholt (Lie/Iversen group)
+ * 1315: [Prof John Bjarne Hansen - UiT](http://uit.no/ansatte/organisasjon/ansatte/person?p_document_id=41807&p_dimension_id=88116): Whole exome sequencing of >900 individuals provides insight into genetic architecture of venous thromboembolism. **Host: Nina Iversen**
+ * 1400: Summary of High Through-put sequencing at AMG (projects and pipelines)
+ * 1445: Lyle group
 
 ### How it works
 
@@ -44,12 +46,10 @@ To speakers:
 * **Speakers to fill in the title of their talk on this page by the monday morning preceeding the talk.** You do this by first registering for GitHub (takes 20 secs), then by clicking the "edit" and writing in the title and clicking "save".
 
 To everybody:
-* Lunch from 1200 to 1230 (we will try to organise something nice like wienerbrød or fruit)
+* Lunch from 1200 to 1230. We will try to organise something nice like wienerbrød or fruit, but you should bring your matpakke. We will have the lunch in seminar room on the 2nd floor, bygg 25, north end when at Ullevål.
 * Talks starting precisely at 1230, 1315, 1400, 1445 (or some other exact times).
 * Compulsory attendance for everybody in FoU - for the talks, not the lunch :)
-* **Important**: we are going to **try** to alternate between Ullevål and Riks. The first wednesday will be at Ullevål.
-* Absolutely no coffee making during talks. Get your brew at lunch or in the breaks between the talks.
-
+* **Important**: the meetings are sometimes at Ullevål and sometimes at Forskningsveien. Please do not turn up at the wrong place.
 
 ### How to travel between the two sites
 
