@@ -9,6 +9,7 @@ Wednesday the **25th of September** (week 39) **@Ullevål**
  * 1315: Undlien
  * 1400: Frengen
  * 1445: Lie
+
 --
 Wednesday the **30th of October** (week 44) **@Forskningsveien Klinisk seksjon**
 * 1200: lunch in the large meeting room
