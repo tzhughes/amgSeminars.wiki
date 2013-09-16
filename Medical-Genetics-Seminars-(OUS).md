@@ -5,8 +5,7 @@ Don't forget to read the "How it works section" further down on this page.
 Wednesday the **25th of September** (week 39) **@Ullevål**
 * 1200: lunch in the seminar room on the second norwegian floor, bygg 25, north end
 * Seminars in the **red auditorium** on the first norwegian floor, bygg 25, north end
- * 1230: Djurovic
-- Ole A. Andreassen "Boosting the power of GWAS - implications for severe mental disorders."
+ * 1230: Djurovic group: Ole A. Andreassen "Boosting the power of GWAS - implications for severe mental disorders."
  * 1315: Undlien
  * 1400: Frengen
  * 1445: Lie
