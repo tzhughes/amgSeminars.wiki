@@ -8,7 +8,7 @@ Wednesday the **25th of September** (week 39) **@Ullevål**
  * 1230: Djurovic group: [Ole A. Andreassen](http://www.med.uio.no/klinmed/personer/vit/olean/) "Boosting the power of GWAS - implications for severe mental disorders."
  * 1315: Undlien
  * 1400: Frengen
- * 1445: Lie
+ * 1445: Lie Group: Caroline Nangato / Mari Ann Kulseth - Title TBA
 
 --
 Wednesday the **30th of October** (week 44) **@Forskningsveien Klinisk seksjon**
