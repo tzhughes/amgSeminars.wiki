@@ -7,7 +7,7 @@ Wednesday the **25th of September** (week 39) **@Ullevål**
 * Seminars in the **red auditorium** on the first norwegian floor, bygg 25, north end
  * 1230: Djurovic group: [Ole A. Andreassen](http://www.med.uio.no/klinmed/personer/vit/olean/) "Boosting the power of GWAS - implications for severe mental disorders."
  * 1315: Undlien
- * 1400: Frengen
+ * 1400: Benedicte Paus "The Norwegian Marfan Syndrome Study"
  * 1445: Lie Group: Caroline Nangato / Mari Ann Kulseth - Title TBA
 
 --
