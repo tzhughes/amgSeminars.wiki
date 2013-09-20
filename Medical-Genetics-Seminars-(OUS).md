@@ -6,7 +6,7 @@ Wednesday the **25th of September** (week 39) **@Ullevål**
 * 1200: lunch in the seminar room on the second norwegian floor, bygg 25, north end
 * Seminars in the **red auditorium** on the first norwegian floor, bygg 25, north end
  * 1230: Djurovic group: [Ole A. Andreassen](http://www.med.uio.no/klinmed/personer/vit/olean/) "Boosting the power of GWAS - implications for severe mental disorders."
- * 1315: Undlien
+ * 1315: Undlien Group: Caroline Lund: "Tuberous sclerosis complex; TSC1, TSC2 - og TSC3?"
  * 1400: Benedicte Paus "The Norwegian Marfan Syndrome Study"
  * 1445: Lie Group: Caroline Nangato / Mari Ann Kulseth - Title TBA
 
