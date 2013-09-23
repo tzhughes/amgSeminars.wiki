@@ -8,7 +8,7 @@ Wednesday the **25th of September** (week 39) **@Ullevål**
  * 1230: Djurovic group: [Ole A. Andreassen](http://www.med.uio.no/klinmed/personer/vit/olean/) "Boosting the power of GWAS - implications for severe mental disorders."
  * 1315: Undlien Group: Caroline Lund: "Tuberous sclerosis complex; TSC1, TSC2 - and TSC3?"
  * 1400: Two short talks - Benedicte Paus "The Norwegian Marfan Syndrome Study" and Madeleine Fannemel TBA
- * 1445: Lie Group: Caroline Nangato / Mari Ann Kulseth - TBA
+ * 1445: Lie Group: Caroline Nangato / Mari Ann Kulseth - mRNA analysis of DNA variants i BRCA1 and BRCA2
 
 --
 Wednesday the **30th of October** (week 44) **@Forskningsveien Klinisk seksjon**
