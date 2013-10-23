@@ -15,7 +15,7 @@ Wednesday the **30th of October** (week 44) **@Forskningsveien Klinisk seksjon**
 * 1200: lunch in the large meeting room
 * Seminars in the large meeting room
  * 1230: Lyle
- * 1315: Hughes
+ * 1315: Hughes: An overview of TSD (tjenester sensitive data) and its importance for the research section
  * 1400: Heimdal
  * 1445: Møller
 
