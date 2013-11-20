@@ -26,7 +26,7 @@ Wednesday the **27th of November** (week 48) **@Forskningsveien Klinisk seksjon*
  * 1230: Heimdal
  * 1315: Undlien
  * 1400: Frengen
- * 1445: [Torbjørn Rognes (Department of Informatics UiO and Department of Microbiology OUS)](http://www.mn.uio.no/ifi/english/people/aca/torognes/)
+ * 1445: [Torbjørn Rognes (Department of Informatics UiO and Department of Microbiology OUS)](http://www.mn.uio.no/ifi/english/people/aca/torognes/): **"Swarm - Fast and exact clustering of amplicons in metagenomic studies"**
 
 --
 Wednesday the **11th of December** (week 50) **@Ullevål**
