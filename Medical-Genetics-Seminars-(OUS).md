@@ -14,10 +14,10 @@ Wednesday the **25th of September** (week 39) **@Ullevål**
 Wednesday the **30th of October** (week 44) **@Forskningsveien Klinisk seksjon**
 * 1200: lunch in the large meeting room
 * Seminars in the large meeting room
- * 1230: Lyle
+ * 1230: Ketil Heimdal: Osler disease, + Trine Prescott/Benedicte Paus: A story that start in western Norway- Rare defect in folate/cobalamin metabolism
  * 1315: Hughes: An overview of TSD (tjenester sensitive data) and its importance for the research section
- * 1400: Heimdal
- * 1445: Møller
+ * 1400: Pål Møller: Personalized medicine for inherited breast cancer
+ * 1445: Ellen Wikenius: Does stress early in life affect child development epigenetically? + Hanne Sorte: Exome sequencing in primary immunodeficiencies + Pubudu Samarkoon: Identification of copy number variants (CNVs) using computational algorithms and array CGH technologies
 
 --
 Wednesday the **27th of November** (week 48) **@Forskningsveien Klinisk seksjon**
