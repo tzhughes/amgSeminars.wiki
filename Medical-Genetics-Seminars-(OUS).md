@@ -25,7 +25,7 @@ Wednesday the **27th of November** (week 48) **@Forskningsveien Klinisk seksjon*
 * Seminars in the large meeting room
  * 1230: Heimdal
  * 1315: Undlien
- * 1400: Frengen
+ * 1400: Eirik Frengen: **Molecular characterization of progressive encephalopathy (PE) in children** & Shalini Thirukeswaran: **A Lafora patient: thorough genetic analysis** & Kira Birkeland: **Copy Number Variation in infertile men** & Ingunn Holm: **Searching for factors modifying gene expression in Currarino Syndrome**
  * 1445: [Torbjørn Rognes (Department of Informatics UiO and Department of Microbiology OUS)](http://www.mn.uio.no/ifi/english/people/aca/torognes/): **"Swarm - Fast and exact clustering of amplicons in metagenomic studies"**
 
 --
