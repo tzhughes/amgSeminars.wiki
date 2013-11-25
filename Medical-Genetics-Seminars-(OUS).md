@@ -22,11 +22,21 @@ Wednesday the **30th of October** (week 44) **@Forskningsveien Klinisk seksjon**
 --
 Wednesday the **27th of November** (week 48) **@Forskningsveien Klinisk seksjon**
 * 1200: lunch in the large meeting room
-* Seminars in the large meeting room
- * 1230: Heimdal
- * 1315: Undlien's group:  Roar Fjær: "Case reports: 2 interesting trios in the epilepsy project" and Magnus Dehli Vigeland: "Improved variant calling in groups and trios: Joint variant calling and the "DeNovoGear" program"
- * 1400: Eirik Frengen: **Molecular characterization of progressive encephalopathy (PE) in children** & Shalini Thirukeswaran: **A Lafora patient: thorough genetic analysis** & Kira Birkeland: **Copy Number Variation in infertile men** & Ingunn Holm: **Searching for factors modifying gene expression in Currarino Syndrome**
- * 1445: [Torbjørn Rognes (Department of Informatics UiO and Department of Microbiology OUS)](http://www.mn.uio.no/ifi/english/people/aca/torognes/): **"Swarm - Fast and exact clustering of amplicons in metagenomic studies"**
+* 12.30 Research group Clinical genetics (Heimdal)
+ * Marianne Nordstrøm, Frambu: **Fysisk aktivitet og fysisk kapasitet hos personer med Downs syndrom, Williams syndrom og Prader-Willis syndrom**
+ * Olaug Rødningen/Ketil Heimdal: **Neste generasjons fenotyping – en sped begynnelse**
+
+* 13.15 Research group Genetics and epigenetics in disease (Undlien)
+ * Roar Fjær: **Case reports: 2 interesting trios in the epilepsy project**
+ * Magnus Dehli Vigeland: **Improved variant calling in groups and trios: Joint variant calling and the ”DeNovoGear” program**
+
+* 14.00: Research group Genome variation in neurodevelopmental diseases or syndromes (Frengen)
+ * Eirik Frengen: **Molecular characterization of progressive encephalopathy (PE) in children**
+ * Salini Thirukeswaran: **A Lafora patient: thourough genetic analysis**
+ * Kira Birkeland: **Copy number variation in infertile men**
+ * Ingunn Holm: **Searching for factors modifying gene expression in Currarino syndrome**
+
+* 1445: [Torbjørn Rognes (Department of Informatics UiO and Department of Microbiology OUS)](http://www.mn.uio.no/ifi/english/people/aca/torognes/): **"Swarm - Fast and exact clustering of amplicons in metagenomic studies"**
 
 --
 Wednesday the **11th of December** (week 50) **@Ullevål**
