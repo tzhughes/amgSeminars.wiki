@@ -42,10 +42,11 @@ Wednesday the **27th of November** (week 48) **@Forskningsveien Klinisk seksjon*
 Wednesday the **11th of December** (week 50) **@Ullevål**
 * 1200: lunch in the seminar room on the second norwegian floor, bygg 25, north end
 * Seminars in the **green** auditorium on the first norwegian floor, bygg 25, north end
- * 1230: Mari Tinholt (Lie/Iversen group)
- * 1315: [Prof John Bjarne Hansen - UiT](http://uit.no/ansatte/organisasjon/ansatte/person?p_document_id=41807&p_dimension_id=88116): Whole exome sequencing of >900 individuals provides insight into genetic architecture of venous thromboembolism. **Host: Nina Iversen**
- * 1400: Summary of High Through-put sequencing at AMG (projects and pipelines)
- * 1445: Lyle group
+ * 1230: Mari Tinholt (Lie/Iversen group): **The link between the hemostatic system and cancer-the role of TFPI and related hemostatic markers.**
+ * 1315: [Prof John Bjarne Hansen - UiT](http://uit.no/ansatte/organisasjon/ansatte/person?p_document_id=41807&p_dimension_id=88116): Searching for novel genetic variants associated with risk of venous thrombosis. **Host: Nina Iversen**
+ * 1400: Technical experiences from targeted HTS sequencing at AMG (Robert Lyle, Magnus Vigeland, Tim Hughes).
+
+
 
 ### How it works
 
