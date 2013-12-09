@@ -32,7 +32,7 @@ Wednesday the **27th of November** (week 48) **@Forskningsveien Klinisk seksjon*
 
 * 14.00: Research group Genome variation in neurodevelopmental diseases or syndromes (Frengen)
  * Eirik Frengen: **Molecular characterization of progressive encephalopathy (PE) in children**
- * Salini Thirukeswaran: **A Lafora patient: thourough genetic analysis**
+ * Shalini Thirukeswaran: **A Lafora patient: thourough genetic analysis**
  * Kira Birkeland: **Copy number variation in infertile men**
  * Ingunn Holm: **Searching for factors modifying gene expression in Currarino syndrome**
 
