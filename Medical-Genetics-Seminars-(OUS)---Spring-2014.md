@@ -2,12 +2,28 @@ Don't forget to read the "How it works section" further down on this page.
 
 ### Spring 2014
 
+Wednesday 26th February (Week 9) - **Forskningsveien**
+* Clinical
+* Møller
 
 --
 
---
+Wednesday 26th March (Week 13) - **Ullevål**
+* Hughes
+* Undlien
 
 --
+
+Wednesday 23rd April (Week 17) - **Forskningsveien**
+* Clinical
+* Robert
+
+--
+
+Wednesday 21st May (Week 21) - **Ullevål**
+* Frengen
+* Djurovic
+* Lie
 
 
 
@@ -25,7 +41,7 @@ To speakers:
 
 To everybody:
 * Lunch from 1200 to 1230. We will try to organise something nice like wienerbrød or fruit, but **you should bring your matpakke**. We will have the lunch in seminar room on the 2nd floor, bygg 25, north end when at Ullevål.
-* Talks starting precisely at 1230, 1315, 1400, 1445 (or some other exact times).
+* Talks starting precisely at 1230, 1315, 1400.
 * Compulsory attendance for everybody in FoU - for the talks, not the lunch :)
 * **Important**: the meetings are sometimes at Ullevål and sometimes at Forskningsveien. Please do not turn up at the wrong place.
 
