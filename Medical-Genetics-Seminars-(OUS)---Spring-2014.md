@@ -5,13 +5,13 @@ Don't forget to read the "How it works section" further down on this page.
 Wednesday 26th February (Week 9) - **Forskningsveien**
 * 1230 Møller: Principles for classification of genetic variants with respect to pathogenecity, with special reference to the work and results of the InSiGHT Variant Interclassification Committe - http://www.ncbi.nlm.nih.gov/pubmed/24362816
 * 1315 Guest speaker for Undlien group: TBA
-* Clinical
+* 1400 Undlien
 
 --
 
 Wednesday 26th March (Week 13) - **Ullevål**
 * 1230 Hughes
-* 1315 Undlien
+* 1315 Clinical
 
 --
 
