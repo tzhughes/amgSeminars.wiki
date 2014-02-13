@@ -3,9 +3,9 @@ Don't forget to read the "How it works section" further down on this page.
 ### Spring 2014
 
 Wednesday 26th February (Week 9) - **Forskningsveien**
-* 1230 Møller: Principles for classification of genetic variants with respect to pathogenecity, with special reference to the work and results of the InSiGHT Variant Interclassification Committe - http://www.ncbi.nlm.nih.gov/pubmed/24362816
-* 1315 Guest speaker for Undlien group: TBA
-* 1400 Undlien
+* 1230 Anide Johansen (Guest speaker for Undlien group): "Zebrafish as an in vivo model for investigation of candidate genes leading to human neurodegenerative diseases"
+* 1315 Møller: Principles for classification of genetic variants with respect to pathogenecity, with special reference to the work and results of the InSiGHT Variant Interclassification Committe - http://www.ncbi.nlm.nih.gov/pubmed/24362816
+* 1400 Undlien group: 
 
 --
 
