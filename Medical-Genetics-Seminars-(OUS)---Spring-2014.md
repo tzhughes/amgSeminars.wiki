@@ -5,18 +5,17 @@ Don't forget to read the "How it works section" further down on this page.
 Wednesday 26th February (Week 9) - **Forskningsveien**
 * 1230 Anide Johansen (Guest speaker for Undlien group): "Zebrafish as an in vivo model for investigation of candidate genes leading to human neurodegenerative diseases"
 * 1315 Møller: Principles for classification of genetic variants with respect to pathogenecity, with special reference to the work and results of the InSiGHT Variant Interclassification Committe - http://www.ncbi.nlm.nih.gov/pubmed/24362816
-* 1400 Undlien group: 
 
 --
 
 Wednesday 26th March (Week 13) - **Ullevål**
 * 1230 Hughes
-* 1315 Clinical
+* 1315 Undlien: Kaja Selmer
 
 --
 
 Wednesday 23rd April (Week 17) - **Forskningsveien**
-* 1230 Clinical
+* 1230 Clinical: Trine Prescott
 * 1315 Robert
 
 --
