@@ -10,7 +10,7 @@ Wednesday 26th February (Week 9) - **Forskningsveien**
 
 Wednesday 26th March (Week 13) - **Ullevål**
 * 1230 Hughes
-* 1315 Undlien: Kaja Selmer
+* 1315 Undlien: Kaja Selmer: "Of men and mice with epilepsy - epigenetics of seizures"
 
 --
 
