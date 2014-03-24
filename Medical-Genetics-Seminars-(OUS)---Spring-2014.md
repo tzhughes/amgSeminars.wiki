@@ -3,14 +3,14 @@ Don't forget to read the "How it works section" further down on this page.
 ### Spring 2014
 
 Wednesday 26th February (Week 9) - **Forskningsveien**
-* 1230 Anide Johansen (Guest speaker for Undlien group): "Zebrafish as an in vivo model for investigation of candidate genes leading to human neurodegenerative diseases"
-* 1315 Møller: Principles for classification of genetic variants with respect to pathogenecity, with special reference to the work and results of the InSiGHT Variant Interclassification Committe - http://www.ncbi.nlm.nih.gov/pubmed/24362816
+* 1230 Anide Johansen (Guest speaker for Undlien group): **Zebrafish as an in vivo model for investigation of candidate genes leading to human neurodegenerative diseases**
+* 1315 Møller: **Principles for classification of genetic variants with respect to pathogenecity, with special reference to the work and results of the InSiGHT Variant Interclassification Committe - http://www.ncbi.nlm.nih.gov/pubmed/24362816**
 
 --
 
 Wednesday 26th March (Week 13) - **Ullevål**
-* 1230 Sara Bremer (Department of Medical Biochemistry OUS, [Bergan group](http://www.imup.uio.no/groups/stein-bergans-group/)) and Tim Hughes: "The genetics of immunosuppression and its actionable endophenotypes"
-* 1315 Undlien: Kaja Selmer: "Of men and mice with epilepsy - epigenetics of seizures"
+* 1230 Sara Bremer (Department of Medical Biochemistry OUS, [Bergan group](http://www.imup.uio.no/groups/stein-bergans-group/)) and Tim Hughes: **The genetics of immunosuppression and its actionable endophenotypes**
+* 1315 Undlien: Kaja Selmer: **Of men and mice with epilepsy - epigenetics of seizures**
 
 --
 
