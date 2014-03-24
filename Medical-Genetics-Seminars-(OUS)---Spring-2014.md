@@ -9,7 +9,7 @@ Wednesday 26th February (Week 9) - **Forskningsveien**
 --
 
 Wednesday 26th March (Week 13) - **Ullevål**
-* 1230 Hughes
+* 1230 Sara Bremer (Department of Medical Biochemistry OUS, [Bergan group](http://www.imup.uio.no/groups/stein-bergans-group/)) and Tim Hughes: "The genetics of immunosuppression and its actionable endophenotypes"
 * 1315 Undlien: Kaja Selmer: "Of men and mice with epilepsy - epigenetics of seizures"
 
 --
