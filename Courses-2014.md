@@ -1,3 +1,15 @@
+### Online courses
+
+On the Coursera platform where you can sign up to take free courses: https://www.coursera.org/
+* https://www.coursera.org/course/genomescience
+* https://www.coursera.org/course/bioinfomethods1
+* https://www.coursera.org/course/scientificcomp
+* https://www.coursera.org/course/behavioralgenetics
+ 
+Harvard´s free platform (https://www.edx.org/course-list/): as for Coursera there are lots of free courses in many subjects so just search for relevant courses.
+
+Thanks to Nabeel for the links to what seems like great resources. If you take one of these courses, please let us know whether it was useful or not so that we can share information on which courses are good.
+
 ### Research computing course week at UiO March 25-28
 
 Includes courses on linux, bash, python and R.
