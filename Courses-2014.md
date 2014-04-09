@@ -15,6 +15,8 @@ https://www.futurelearn.com/courses/cancer-and-the-genomic-revolution?utm_source
  
 https://www.futurelearn.com/courses/inside-cancer-2014-q3?utm_source=FLNewsletterApril&utm_medium=email&utm_campaign=2ndrunInsideCancerBath
 
+Online Introduction to Computer Science taken by Hanna Helgeland that she says is good: https://www.udacity.com/course/cs101
+
 ### Research computing course week at UiO March 25-28
 
 Includes courses on linux, bash, python and R.
