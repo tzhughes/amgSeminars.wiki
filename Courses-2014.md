@@ -10,6 +10,11 @@ Harvard´s free platform (https://www.edx.org/course-list/): as for Coursera the
 
 Thanks to Nabeel for the links to what seems like great resources. If you take one of these courses, please let us know whether it was useful or not so that we can share information on which courses are good.
 
+Some other links:
+https://www.futurelearn.com/courses/cancer-and-the-genomic-revolution?utm_source=FLNewsletterApril&utm_medium=email&utm_campaign=1strunCancer21stGlasgow
+ 
+https://www.futurelearn.com/courses/inside-cancer-2014-q3?utm_source=FLNewsletterApril&utm_medium=email&utm_campaign=2ndrunInsideCancerBath
+
 ### Research computing course week at UiO March 25-28
 
 Includes courses on linux, bash, python and R.
