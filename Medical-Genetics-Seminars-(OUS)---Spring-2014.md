@@ -15,7 +15,7 @@ Wednesday 26th March (Week 13) - **Ullevål**
 --
 
 Wednesday 23rd April (Week 17) - **Forskningsveien**
-* 1230 Clinical: Trine Prescott
+* 1230 Trine Prescott: **The patient - diamond in the rough**
 * 1315 Robert
 
 --
