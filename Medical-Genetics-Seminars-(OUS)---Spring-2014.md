@@ -1,5 +1,7 @@
 Don't forget to read the "How it works section" further down on this page.
 
+If you want to get updates of when the seminars will take place, sign up for the mailing list fouseminaramg@medisin.uio.no
+
 ### Spring 2014
 
 Wednesday 26th February (Week 9) - **Forskningsveien**
@@ -16,7 +18,9 @@ Wednesday 26th March (Week 13) - **Ullevål**
 
 Wednesday 23rd April (Week 17) - **Forskningsveien**
 * 1230 Trine Prescott: **The patient - diamond in the rough**
-* 1315 Robert
+* 1315 Lyle Group
+  * Pubudu Samarakoon: **CNV identification - verification pipeline and analysis of CNVs and SNVs using biological networks**
+  * Derek Wilkinson: **Yeast colony formation as a model of cancer progression: metabolic and regulatory parallels**
 
 --
 
