@@ -27,7 +27,7 @@ Wednesday 23rd April (Week 17) - **Forskningsveien**
 Wednesday 21st May (Week 21) - **Ullevål**
 * 1230 Frengen
 * 1315 Djurovic
-* 1400 Lie
+* 1400 Lie: Hanna Helgeland: **The thymic transcriptome and genetic risk of autoimmune diseases**
 
 
 
