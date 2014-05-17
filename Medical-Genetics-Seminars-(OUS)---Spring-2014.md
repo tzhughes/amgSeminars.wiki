@@ -25,7 +25,9 @@ Wednesday 23rd April (Week 17) - **Forskningsveien**
 --
 
 Wednesday 21st May (Week 21) - **Ullevål**
-* 1230 Frengen
+* 1230 Frengen Group
+  * Tuva Barøy, PhD-student: **Rhizomelic chondrodysplasia punctata-like phenotype due to a novel _PEX5 _mutation**
+  * Christeen R. J. Pedurupillay, PhD-student: **Novel compound heterozygous _UBE3B _mutations in two sisters with Kaufman oculocerebrofacial syndrome**
 * 1315 Djurovic
 * 1400 Lie: Hanna Helgeland: **The thymic transcriptome and genetic risk of autoimmune diseases**
 
