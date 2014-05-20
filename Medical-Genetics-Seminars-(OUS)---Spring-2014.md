@@ -28,7 +28,7 @@ Wednesday 21st May (Week 21) - **Ullevål**
 * 1230 Frengen Group
   * Tuva Barøy, PhD-student: **Rhizomelic chondrodysplasia punctata-like phenotype due to a novel _PEX5_ mutation**
   * Christeen R. J. Pedurupillay, PhD-student: **Novel compound heterozygous _UBE3B_ mutations in two sisters with Kaufman oculocerebrofacial syndrome**
-* 1315 Djurovic: Using stem cells to understand the underlying mechanisms of polygenic risk of severe mental disorder
+* 1315 Djurovic: **Using stem cells to understand the underlying mechanisms of polygenic risk of severe mental disorder**
 * 1345 Lie: Hanna Helgeland: **The thymic transcriptome and genetic risk of autoimmune diseases**
 
 
