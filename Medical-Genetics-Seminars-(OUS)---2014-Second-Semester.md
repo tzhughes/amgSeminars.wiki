@@ -43,8 +43,7 @@ To speakers:
 * **Speakers to fill in the title of their talk on this page by the monday morning preceeding the talk.** You do this by first registering for GitHub (takes 20 secs), then by clicking the "edit" and writing in the title and clicking "save".
 
 To everybody:
-* Lunch from 1200 to 1230. We will try to organise something nice like wienerbrød or fruit, but **you should bring your matpakke**. We will have the lunch in seminar room on the 2nd floor, bygg 25, north end when at Ullevål.
-* Talks starting precisely at 1230, 1315, 1400.
+* Important to try to keep to limit your talk to the time allocated.
 * Compulsory attendance for everybody in FoU - for the talks, not the lunch :)
 * **Important**: the meetings are sometimes at Ullevål and sometimes at Forskningsveien. Please do not turn up at the wrong place.
 
