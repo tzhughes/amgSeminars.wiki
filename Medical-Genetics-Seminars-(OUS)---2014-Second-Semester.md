@@ -8,6 +8,7 @@ Wednesday September 24th (Week 39) - **Ullevål**
 * 1330 Undlien: **Title**
 * 1415 Hughes: **Title**
 * 1500 Djurovic:  **Title**
+
 --
 
 Wednesday October 29th (Week 44) - **Forskningsveien**
