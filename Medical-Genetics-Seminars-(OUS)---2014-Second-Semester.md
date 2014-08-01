@@ -4,28 +4,29 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 ### Autumn 2014
 
-Wednesday Date (Week X) - **Forskningsveien**
-* 1230 Speaker (Group): **Title**
-* 1315 Speaker (Group): **Title**
+Wednesday September 24th (Week 39) - **Ullevål**
+* 1330 Undlien: **Title**
+* 1415 Hughes: **Title**
+* 1500 Djurovic:  **Title**
+--
+
+Wednesday October 29th (Week 44) - **Forskningsveien**
+* 1330 Møller: **Title**
+* 1415 Paus: **Title**
+* 1500 Frengen: **Title**
+
 
 --
 
-Wednesday Date (Week X) - **Forskningsveien**
-* 1230 Speaker (Group): **Title**
-* 1315 Speaker (Group): **Title**
+Wednesday November 12th (Week 46) - **Forskningsseminar location still to be determined**
+* Either journal club on a specific theme or lots of short presentations of specific technical themes from groups (things people think other groups might find interesting).
 
 
 --
 
-Wednesday Date (Week X) - **Forskningsveien**
-* 1230 Speaker (Group): **Title**
-* 1315 Speaker (Group): **Title**
-
---
-
-Wednesday Date (Week X) - **Forskningsveien**
-* 1230 Speaker (Group): **Title**
-* 1315 Speaker (Group): **Title**
+Wednesday December 17th (Week 51) - **Ullevål**
+* 1330 Lie: **Title**
+* 1415 Lyle: **Title**
 
 
 ### How it works
