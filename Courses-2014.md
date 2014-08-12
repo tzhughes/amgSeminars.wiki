@@ -18,7 +18,7 @@ Emnet gir kunnskap om moderne sekvenserings-teknologier og deres bruksområder. 
 
 http://www.uio.no/studier/emner/matnat/ifi/INF-BIO5120/
 
-### Bioinformatics for Molecular Biology
+### Bioinformatics for Molecular Biology (UiO) - høst
 
 This course will introduce students to bioinformatics resources and tools for molecular biology research. Scientists actively developing and applying bioinformatics tools in their research will talk about their fields in general as well as their own work. Students must bring a lap-top for in-course demonstrations as well as practical lab exercises. The course is mainly intended for biology students but is also open for students with a computer science or related background  wishing to extend their knowledge of informatics problems in the biological domain. No prior background in bioinformatics or computer science is required.
 
