@@ -21,7 +21,7 @@ Wednesday October 29th (Week 44) - **Forskningsveien**
 
 --
 
-Wednesday November 12th (Week 46) - **Forskningsseminar location still to be determined**
+Wednesday 19th and Thursday 20th November (Week 47) - **Cruise Conference to København**
 * Either journal club on a specific theme or lots of short presentations of specific technical themes from groups (things people think other groups might find interesting).
 
 
