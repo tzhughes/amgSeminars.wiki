@@ -5,7 +5,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 ### Autumn 2014
 
 Wednesday September 24th (Week 39) - **Ullevål Rød Auditorium**
-* 1330 Undlien: **Title**
+* 1330 Selmer: Autozygosity mapping with exome data - useful also in non-consanguineous patients
 * 1415 Hughes and Djurovic: A splice site SNP in ANK3 points to the molecular basis of the gene's association with bipolar disorder
 
 
