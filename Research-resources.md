@@ -1,6 +1,6 @@
 ## Forskningshåndbok
 
-http://www.oslo-universitetssykehus.no/OMOSS_/AVDELINGER_/KVINNE-OG-BARNEKLINIKKEN_/FORSKNING_/FORSKNINGSHANDBOKEN_/Sider/side.aspx
+[The Research Handbook - "From Idea to Publication"](http://www.oslo-universitetssykehus.no/OMOSS_/AVDELINGER_/KVINNE-OG-BARNEKLINIKKEN_/FORSKNING_/FORSKNINGSHANDBOKEN_/Sider/side.aspx)
 
 ## Publications
 
@@ -17,7 +17,8 @@ http://www.oslo-universitetssykehus.no/OMOSS_/AVDELINGER_/KVINNE-OG-BARNEKLINIKK
 
 ## Ethics
 
-* Get text from Norsk Psykolog Foregning
+* An interesting article with interesting references https://www.etikkom.no/Aktuelt/Aktuelt/Nyheter/2014/Debatt-Skap-bevissthet-om-forskningsetikk/
+* [General guidelines for ethical research](https://www.etikkom.no/Forskningsetikk/Etiske-retningslinjer/Generelle-forskningsetiske-retningslinjer/)
 * Special clinical requirements.
 * Vancouver rules
 
