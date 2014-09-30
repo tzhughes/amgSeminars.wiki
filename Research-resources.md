@@ -17,7 +17,7 @@
 
 ## Ethics
 
-* An interesting article with interesting references https://www.etikkom.no/Aktuelt/Aktuelt/Nyheter/2014/Debatt-Skap-bevissthet-om-forskningsetikk/
+* An [article](https://www.etikkom.no/Aktuelt/Aktuelt/Nyheter/2014/Debatt-Skap-bevissthet-om-forskningsetikk/) emphasasing the importance of making students aware of research ethics.  The article contains several interesting references 
 * [General guidelines for ethical research](https://www.etikkom.no/Forskningsetikk/Etiske-retningslinjer/Generelle-forskningsetiske-retningslinjer/)
 * Special clinical requirements.
 * Vancouver rules
