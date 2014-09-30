@@ -1,13 +1,13 @@
 ## Forskningshåndbok
 
-[The Research Handbook - "From Idea to Publication"](http://www.oslo-universitetssykehus.no/OMOSS_/AVDELINGER_/KVINNE-OG-BARNEKLINIKKEN_/FORSKNING_/FORSKNINGSHANDBOKEN_/Sider/side.aspx)
+[The Research Handbook - "From Idea to Publication"](http://www.oslo-universitetssykehus.no/OMOSS_/AVDELINGER_/KVINNE-OG-BARNEKLINIKKEN_/FORSKNING_/FORSKNINGSHANDBOKEN_/Sider/side.aspx) - written by Norwegian researchers but also available in English.
 
 ## Publications
 
 * Style guides
   * Economist style guide (http://www.economist.com/styleguide/introduction)
   * Scientific style guides
-* Vancouver rules
+* [Vancouver protocol](http://www.google.no/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&ved=0CB8QFjAA&url=http%3A%2F%2Fwww.research.mq.edu.au%2Fabout%2Fresearch_%40_macquarie%2Fpolicies%2C_procedures_and_conduct%2Fdocuments%2FVancouver.pdf&ei=J2IqVPCRNoa4ygPirIGgAg&usg=AFQjCNEwDYuVzUFyenaz6sJKHX2GTmjD0Q&sig2=w1JomnaVXLPbwN23SFT6zg&bvm=bv.76477589,d.bGQ) - Uniform Requirements for Manuscripts Submitted to Biomedical Journals, including rules on paper authorship.
 * Good graphs
   * ggplot2
   * Bang Wong's points of view column in Nature Methods (http://clearscience.info/wp/?p=546)
