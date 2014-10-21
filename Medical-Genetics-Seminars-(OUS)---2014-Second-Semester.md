@@ -16,7 +16,7 @@ Wednesday October 29th (Week 44) - **Forskningsveien**
  * Eli Marie Grindedal: Normal IHC in PMS2-associated colorectal cancer
  * Cecile Heramb: Ten modifiers of BRCA1 penetrance validated in a Norwegian series
 * 1415 Paus: **Title**
-* 1500 Frengen: **Title**
+* 1500 Frengen: **Guide lines for co-authorship at AMG**
 
 
 --
