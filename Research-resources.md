@@ -27,3 +27,8 @@
 * Hierarchy / lack of hierarchy.
 * Misunderstandings as to who makes the decisions.
 
+## Other
+
+Biologists and computer science
+http://cryptogenomicon.wordpress.com/2014/11/01/high-throughput-sequencing-for-neuroscience/
+
