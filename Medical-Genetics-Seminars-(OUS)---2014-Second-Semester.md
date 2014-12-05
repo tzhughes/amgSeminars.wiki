@@ -31,7 +31,7 @@ Wednesday 19th and Thursday 20th November (Week 47) - **Cruise Conference to Kø
 Wednesday December 17th (Week 51) - **Ullevål Grønn Auditorium**
 * 1330 Lie: **Title**
 * 1415 Lyle: **Title**
-
+* 1500 Misceo: **Progressive encephalopathies in childhood, project update**
 
 ### How it works
 
