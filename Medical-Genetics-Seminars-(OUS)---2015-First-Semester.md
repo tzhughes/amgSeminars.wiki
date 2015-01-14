@@ -4,25 +4,25 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 ### Spring 2015
 
-Wednesday 11th February (Week 7) - **Location TBA**
+Wednesday 11th February (Week 7) - **Ullevål**
 * 1330 Frengen
 * 1415 Møller
 
 --
 
-Wednesday 11th March (Week 11) - **Location TBA**
+Wednesday 11th March (Week 11) - **Forskningsveien**
 * 1330 Undlien
 * 1415 Paus
 
 --
 
-Wednesday 15th April (week 16) - **Location TBA**
+Wednesday 15th April (week 16) - **Ullevål**
 * Hughes
 * Djurovic
 
 --
 
-Wednesday 13th May (Week 20) - **Location TBA**
+Wednesday 13th May (Week 20) - **Ullevål**
 * 1330 Lie
 * 1415 Lyle
 
