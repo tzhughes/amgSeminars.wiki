@@ -4,7 +4,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 ### Spring 2015
 
-Wednesday 11th February (Week 7) - **Ullevål**
+Wednesday 11th February (Week 7) - **Ullevål- grønt aud**
 * 1330 Frengen
 * 1415 Møller
 
@@ -16,13 +16,13 @@ Wednesday 11th March (Week 11) - **Forskningsveien**
 
 --
 
-Wednesday 15th April (week 16) - **Ullevål**
+Wednesday 15th April (week 16) - **Ullevål - rødt aud**
 * Hughes
 * Djurovic
 
 --
 
-Wednesday 13th May (Week 20) - **Ullevål**
+Wednesday 13th May (Week 20) - **Ullevål - grønt aud**
 * 1330 Lie
 * 1415 Lyle
 
