@@ -6,7 +6,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 Wednesday 11th February (Week 7) - **Ullevål- grønt aud**
 * 1330 Doriana Misceo:  **Encephalopathies in childreen: a WES trio study.**
-                Nadia Skauli: **Exome sequencing in infantile epileptic encephalopathy reveals a novel variant in PIGT.** 
+                Nadia Skauli: **Whole Exome sequencing in infantile epileptic encephalopathy reveals a novel variant in PIGT.** 
 * 1415 Pål Møller: **Inherited breast cancer: Tumour biologies and effects of interventions stratified by genetic causative mutations.**
 
 --
