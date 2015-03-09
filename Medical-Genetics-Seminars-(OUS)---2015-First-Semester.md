@@ -12,9 +12,8 @@ Wednesday 11th February (Week 7) - **Ullevål- grønt aud**
 --
 
 Wednesday 11th March (Week 11) - **Forskningsveien**
-* 1330 Undlien
-* 1415 Paus
-
+* 1330 Magnus Vigeland: Pilot study: Trio sequencing in ID; Background and analyses
+* 1415 Anne Blomhoff and Madeleine Fannemel: Pilot study: Trio sequencing in ID; Clinical cases
 --
 
 Wednesday 15th April (week 16) - **Ullevål - rødt aud**
