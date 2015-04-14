@@ -18,8 +18,12 @@ Wednesday 11th March (Week 11) - **Forskningsveien**
 --
 
 Wednesday 15th April (week 16) - **Ullevål - rødt aud**
-* Hughes
-* Djurovic
+* Lavinia Athanasiu
+* Mumtaz Hussain Taqi
+* Tim Hughes
+* Srdjan Djurovic
+**Ankyrin3, a top hit in GWAS for Bipolar and Schizophrenia, where we are attempting to further clarify the gene's role in the etiology of these diseases.**
+
 
 --
 
