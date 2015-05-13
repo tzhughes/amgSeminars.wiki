@@ -28,7 +28,8 @@ Wednesday 15th April (week 16) - **Ullevål - rødt aud**
 --
 
 Wednesday 13th May (Week 20) - **Ullevål - grønt aud**
-* 1330 Lie
+* 1330 Eva Kristine Klemsdal Henriksen: **T-cell receptor sequencing in Primary Sclerosing Cholangitis.** 
+*      Mari Tinholt
 * 1415 Lyle
 
 
