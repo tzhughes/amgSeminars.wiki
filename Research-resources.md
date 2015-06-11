@@ -29,6 +29,10 @@
 
 ## Other
 
-Biologists and computer science
+* Biologists and computer science
 http://cryptogenomicon.wordpress.com/2014/11/01/high-throughput-sequencing-for-neuroscience/
+* Nick Loman & Mick Watson: So you want to be a computational biologist? http://www.nature.com/nbt/journal/v31/n11/full/nbt.2740.html
+* Manuel Corpas et al, How Not to Be a Bioinformatician http://www.scfbm.org/content/7/1/3
+* Geir Kjetil Sandve et al Ten Simple Rules for Reproducible Computational Research http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.1003285
+* Greg Wilson et al, Best Practices for Scientific Computing http://www.plosbiology.org/article/info%3Adoi%2F10.1371%2Fjournal.pbio.1001745
 
