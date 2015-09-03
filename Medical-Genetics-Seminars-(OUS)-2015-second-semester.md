@@ -30,8 +30,8 @@ November - no seminar as FoU annual seminar will be held
 --
 
 Wednesday 9th December (Week 50) - **Location Grønt aud Ullevål**
-1330 Djurovic
-1415 Rayner
+* 1330 Djurovic
+* 1415 Rayner
 
 
 ### How it works
