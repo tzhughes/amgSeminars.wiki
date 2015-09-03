@@ -12,7 +12,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 ### Autumn 2015
 
-Wednesday 23rd September (Week 39) - **Location TBA**
+Wednesday 23rd September (Week 39) - **Grønn Auditorium Ullevål**
 * 1330 Undlien
 * 1415 Frengen
 
