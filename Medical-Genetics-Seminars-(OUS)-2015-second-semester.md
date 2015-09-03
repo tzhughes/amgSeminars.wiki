@@ -12,20 +12,26 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 ### Autumn 2015
 
-Wednesday 16th September (Week 38) - **Location Ullevål rød**
-
---
-
-Wednesday 14th October (Week 42) - **Location Ullevål rød**
-
---
-
-Wednesday 18th November (week 47) - **Location Ullevål rød**
+Wednesday 23rd September (Week 39) - **Location TBA**
+* 1330 Undlien
+* 1415 Frengen
 
 
 --
 
-Wednesday 9th December (Week 50) - **Location Ullevål grønn**
+Wednesday 21st October (Week 43) - **Location TBA**
+* 1330 Lie
+* 1415 Lyle
+
+--
+
+November - no seminar as FoU annual seminar will be held
+
+--
+
+Wednesday 9th December (Week 50) - **Location Grønt aud Ullevål**
+1330 Djurovic
+1415 Rayner
 
 
 ### How it works
