@@ -14,7 +14,8 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 Wednesday 23rd September (Week 39) - **Grønn Auditorium Ullevål**
 * 1330 Undlien
-* 1415 Frengen
+* 1415 Frengen: PhD-student Thilini Gamage presents "An update on the mouse model expressing the Stormorken syndrome mutation"
+
 
 
 --
