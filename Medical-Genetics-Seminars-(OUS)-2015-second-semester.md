@@ -21,7 +21,7 @@ Wednesday 23rd September (Week 39) - **Grønn Auditorium Ullevål**
 --
 
 Wednesday 21st October (Week 43) - **Location TBA**
-* 1330 Lie
+* 1330 Lie: Hanna Helgeland "RNA-seq of human thymic T-cells"
 * 1415 Lyle
 
 --
