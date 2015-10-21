@@ -4,6 +4,7 @@
 
 ## Publications
 
+* Nice overview of the publication process with video interviews: http://www.cell.com/publicationguide
 * Style guides
   * Economist style guide (http://www.economist.com/styleguide/introduction)
   * Scientific style guides
