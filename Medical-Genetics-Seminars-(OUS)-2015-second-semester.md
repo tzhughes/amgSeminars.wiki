@@ -31,7 +31,10 @@ November - no seminar as FoU annual seminar will be held
 --
 
 Wednesday 9th December (Week 50) - **Location Grønt aud Ullevål**
-* 1330 Djurovic
+* 1330 Djorovic
+ * Srdjan Djurovic : Introduction – Mol.psych. group iPSC efforts (5 min.)
+ * Agata A. R. Impellizzeri : Update - recent status (10.min.)
+ * Attila Szabo : Application of iPSCc to investigate the role of inflammatory factors in severe mental disorders (20 min.)
 * 1415 Rayner
 
 
