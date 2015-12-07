@@ -16,8 +16,6 @@ Wednesday 23rd September (Week 39) - **Grønn Auditorium Ullevål**
 * 1330 Undlien: Kaja Selmer: Epigenetics of dietary treatment of epilepsy
 * 1415 Frengen: PhD-student Thilini Gamage presents "An update on the mouse model expressing the Stormorken syndrome mutation"
 
-
-
 --
 
 Wednesday 21st October (Week 43) - **Location TBA**
@@ -31,11 +29,11 @@ November - no seminar as FoU annual seminar will be held
 --
 
 Wednesday 9th December (Week 50) - **Location Grønt aud Ullevål**
-* 1330 Djorovic
- * Srdjan Djurovic : Introduction – Mol.psych. group iPSC efforts (5 min.)
- * Agata A. R. Impellizzeri : Update - recent status (10.min.)
- * Attila Szabo : Application of iPSCc to investigate the role of inflammatory factors in severe mental disorders (20 min.)
-* 1415 Rayner
+* 1330 Djorovic group
+ * Srdjan Djurovic : Introduction – Mol.psych. group iPSC efforts (15 min.)
+ * Agata A. R. Impellizzeri : Update - recent status (20.min.)
+ * Attila Szabo : Application of iPSCc to investigate the role of inflammatory factors in severe mental disorders (25 min.)
+
 
 
 ### How it works
