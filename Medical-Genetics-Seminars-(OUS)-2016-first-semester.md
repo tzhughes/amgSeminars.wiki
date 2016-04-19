@@ -5,7 +5,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 
 
-### Spring 2016 2015
+### Spring 2016
 
 
 
