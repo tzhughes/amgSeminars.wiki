@@ -16,7 +16,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 --
 
 18th Mai 13:30 - Green auditorium
-* Eirik
+* Christeen R. J.Pedurupillay (Eirik) - Identification and validation of disease-causing genetic variants in rare pediatric neurological disorders using whole exome sequencing (WES)
 * Benedicte Lie
 * Tim
 
