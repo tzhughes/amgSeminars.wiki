@@ -17,7 +17,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 18th Mai 13:30 - Green auditorium
 * Christeen R. J.Pedurupillay (Eirik) - Identification and validation of disease-causing genetic variants in rare pediatric neurological disorders using whole exome sequencing (WES)
-* Benedicte Lie
+* Maria Dehli (Benedicte Lie): AIM - Antibiotic treatment in patients with chronic low back pain and Modic changes
 * Tim: A detailed map of ANK3 isoform expression in the mammalian brain implicates oligodendrocytes in the etiology of bipolar disorder
 
 --
