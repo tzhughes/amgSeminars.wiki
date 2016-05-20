@@ -22,10 +22,10 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 --
 
-15th June 13:30 - TBA
+15th June 13:30 - Ullevål
 * Benedicte Paus
 * Robert
-* Pål
+* Pål: The rise and fall of inherited breast cancer
 
 
 
