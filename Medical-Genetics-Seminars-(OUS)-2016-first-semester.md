@@ -23,9 +23,10 @@ If you want to get updates of when the seminars will take place, sign up for the
 --
 
 15th June 13:30 - Ullevål
-* Benedicte Paus
-* Kristina (Robert): PharmaTox or PharmaSafe: Medications during pregnancy, neurodevelopmental disorders, and epigenetic outcomes
-* Pål: The rise and fall of inherited breast cancer
+* Benedicte Paus: Research on rare genetic disorders. Glimpses and highlights from recent research in the group
+* Pål Møller: The rise and fall of inherited breast cancer
+* Kristina Gervin (Robert): PharmaTox or PharmaSafe: Medications during pregnancy, neurodevelopmental disorders, and epigenetic outcomes
+
 
 
 
