@@ -23,7 +23,9 @@ If you want to get updates of when the seminars will take place, sign up for the
 --
 
 15th June 13:30 - Ullevål
-* Benedicte Paus: Research on rare genetic disorders. Glimpses and highlights from recent research in the group
+* Clinical genetics group
+  * Benedicte Paus: Research on rare genetic disorders. Glimpses and highlights from recent research in the group
+  * Karen Helene Ørstavik: Autoimmune disorders in females - the price for having two X-chromosomes?
 * Pål Møller: The rise and fall of inherited breast cancer
 * Kristina Gervin (Robert): PharmaTox or PharmaSafe: Medications during pregnancy, neurodevelopmental disorders, and epigenetic outcomes
 
