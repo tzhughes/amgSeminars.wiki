@@ -15,7 +15,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 16th November 13:30 - Red auditorium
 * Eirik
-* Benedicte
+* Benedicte Lie
 
 --
 
