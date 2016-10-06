@@ -7,7 +7,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 ### Autumn 2016
 
-26th October 13:30 - green available
+26th October 13:30 - Green auditorium
 * Eirik
 * Dag
 
