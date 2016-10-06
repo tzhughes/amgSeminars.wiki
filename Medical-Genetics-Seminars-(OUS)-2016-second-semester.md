@@ -7,14 +7,14 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 ### Autumn 2016
 
-12th October 13:30 - Neither red or green available, but green available on 26th
-* Simon
+26th October 13:30 - green available
+* Eirik
 * Dag
 
 --
 
-16th November 13:30 - Red auditorium
-* Eirik
+23th November 13:30 - Green auditorium
+* Simon
 * Benedicte Lie
 
 --
