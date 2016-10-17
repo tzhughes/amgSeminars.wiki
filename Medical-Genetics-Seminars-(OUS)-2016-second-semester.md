@@ -8,7 +8,9 @@ If you want to get updates of when the seminars will take place, sign up for the
 ### Autumn 2016
 
 26th October 13:30 - Green auditorium
-* Eirik
+* Tuva Barøy: Characterization of novel genetic variants causing syndromic intellectual disability
+* Samudita Senaratne: Loss of CBY1 causes Joubert syndrome
+
 * Dag
 
 --
