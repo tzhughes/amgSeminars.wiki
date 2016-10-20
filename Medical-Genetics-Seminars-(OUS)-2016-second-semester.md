@@ -11,7 +11,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 * Tuva Barøy: Characterization of novel genetic variants causing syndromic intellectual disability
 * Samudita Senaratne: Loss of CBY1 causes Joubert syndrome
 
-* Dag
+* Dag Undlien & co: About the ICT lighthouse and BIG MED projects
 
 --
 
