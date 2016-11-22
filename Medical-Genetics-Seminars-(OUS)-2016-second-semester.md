@@ -16,8 +16,9 @@ If you want to get updates of when the seminars will take place, sign up for the
 --
 
 23th November 13:30 - Green auditorium
-* Simon
-* Benedicte Lie
+* 1330: Jonas Langerud (Iversen): Functional study of BRCA1 variants found in breast cancer patients.
+* 1350: Mari Tinholt (Iversen): Role of coagulation factor V in breast cancer.
+* 1415: Asgeir Lande (Lie): ImmunoME and preliminary results after HLA-sequencing 222 ME patients
 
 --
 
