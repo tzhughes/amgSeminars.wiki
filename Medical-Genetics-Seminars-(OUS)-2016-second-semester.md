@@ -23,8 +23,8 @@ If you want to get updates of when the seminars will take place, sign up for the
 --
 
 14th December 13:30 - Green auditorium
-* Robert
-* Srdjan
+* Robert - Pubudu Samarakoon - Computational prediction of disease-causing CNVs from exome sequence data
+* Srdjan - Ida Sønderby - 
 
 
 
