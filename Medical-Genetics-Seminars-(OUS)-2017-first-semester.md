@@ -5,26 +5,28 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 
 
-### Autumn 2016
+### Spring 2017
 
-26th October 13:30 - Green auditorium
-* Tuva Barøy: Characterization of novel genetic variants causing syndromic intellectual disability
-* Samudita Senaratne: Loss of CBY1 causes Joubert syndrome
 
-* Dag Undlien & co: About the ICT lighthouse and BIGMED projects
+February 13:30 - Green auditorium
 
 --
 
-23th November 13:30 - Green auditorium
-* 1330: Jonas Langerud (Iversen): Functional study of BRCA1 variants found in breast cancer patients.
-* 1350: Mari Tinholt (Iversen): Role of coagulation factor V in breast cancer.
-* 1415: Asgeir Lande (Lie): ImmunoME and preliminary results after HLA-sequencing 222 ME patients
+March 13:30 - Green auditorium
 
 --
 
-14th December 13:30 - Green auditorium
-* Robert - Pubudu Samarakoon - Computational prediction of disease-causing CNVs from exome sequence data
-* Srdjan - Ida Sønderby - Association of Subcortical Brain Volumes with CNVs
+April 13:30 - Green auditorium
+
+--
+
+May 13:30 - Green auditorium
+
+--
+
+June 13:30 - Green auditorium
+
+
 
 
 
