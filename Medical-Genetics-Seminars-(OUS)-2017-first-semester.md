@@ -8,20 +8,20 @@ If you want to get updates of when the seminars will take place, sign up for the
 ### Spring 2017
 
 15th of March (red auditorium)
-Frengen
-Paus
+* Frengen
+* Paus
  
 26th of April (green auditorium)
-Selmer
-Rayner
+* Selmer
+* Rayner
  
 24th of May (green auditorium)
-Djurovic
-Lyle
+* Djurovic
+* Lyle
  
 21st of June (green auditorium)
-Lie
-Møller
+* Lie
+* Møller
 
 
 
