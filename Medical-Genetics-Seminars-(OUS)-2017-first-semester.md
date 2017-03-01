@@ -21,7 +21,7 @@ If you want to get updates of when the seminars will take place, sign up for the
  
 21st of June (green auditorium)
 * Lie
-* Møller
+* Hughes
 
 
 
