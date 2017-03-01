@@ -7,25 +7,21 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 ### Spring 2017
 
-
-February 13:30 - Green auditorium
-
---
-
-March 13:30 - Green auditorium
-
---
-
-April 13:30 - Green auditorium
-
---
-
-May 13:30 - Green auditorium
-
---
-
-June 13:30 - Green auditorium
-
+15th of March (red auditorium)
+Frengen
+Paus
+ 
+26th of April (green auditorium)
+Selmer
+Rayner
+ 
+24th of May (green auditorium)
+Djurovic
+Lyle
+ 
+21st of June (green auditorium)
+Lie
+Møller
 
 
 
