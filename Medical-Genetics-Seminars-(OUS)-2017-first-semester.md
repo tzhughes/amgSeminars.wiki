@@ -8,7 +8,8 @@ If you want to get updates of when the seminars will take place, sign up for the
 ### Spring 2017
 
 15th of March (red auditorium)
-* Frengen
+* Rayner
+  * Albert Pla Planas: miRNA target prediction based on Deep Learning
 * Paus
   * Overlege Madeleine Fannemel (14.15-14.30):
 Clinical and molecular consequences of disease-associated de novo mutations in SATB2
@@ -17,7 +18,7 @@ Evaluation of the HTS gene panel for heritable connective tissue disorders at AM
  
 26th of April (green auditorium)
 * Selmer
-* Rayner
+* Frengen
  
 24th of May (green auditorium)
 * Djurovic
