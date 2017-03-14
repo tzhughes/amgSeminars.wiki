@@ -10,6 +10,10 @@ If you want to get updates of when the seminars will take place, sign up for the
 15th of March (red auditorium)
 * Frengen
 * Paus
+  * Overlege Madeleine Fannemel (14.15-14.30):
+Clinical and molecular consequences of disease-associated de novo mutations in SATB2
+  * Stud. med. Marita Knudsen Pope (14.30-15.00):
+Evaluation of the HTS gene panel for heritable connective tissue disorders at AMG
  
 26th of April (green auditorium)
 * Selmer
