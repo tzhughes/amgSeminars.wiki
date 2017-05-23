@@ -17,12 +17,15 @@ Clinical and molecular consequences of disease-associated de novo mutations in S
 Evaluation of the HTS gene panel for heritable connective tissue disorders at AMG
  
 26th of April (green auditorium)
-* Selmer
-* Frengen
+* 1330: Doriana Misceo "Dysfunction of thyroid hormone transporter OATP1C1 causes neurodegeneration and dementia"
+
+* 1415: Magnus Vigeland "The missing grandchildren of Argentina. Evaluating the statistical power of DNA-based identification"
+
  
 24th of May (green auditorium)
-* Djurovic
-* Lyle
+* 1330: Mari Spildrejorde: Human Embryonic Stem Cells as a Model for Paracetamol Induced Epigenetic Deregulation and Neurotoxicity
+* 1400: Haakon Egdetveit Nustad: Genetic Analysis Workshop 20: QC and heritability in DNA methylation data
+* 1430 Alice Popejoy: Phenome-Wide Association Studies (PheWAS) with EHR and Clinical Research Data
  
 21st of June (green auditorium)
 * Lie
