@@ -18,7 +18,6 @@ Evaluation of the HTS gene panel for heritable connective tissue disorders at AM
  
 26th of April (green auditorium)
 * 1330: Doriana Misceo "Dysfunction of thyroid hormone transporter OATP1C1 causes neurodegeneration and dementia"
-
 * 1415: Magnus Vigeland "The missing grandchildren of Argentina. Evaluating the statistical power of DNA-based identification"
 
  
