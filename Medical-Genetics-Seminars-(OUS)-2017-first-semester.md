@@ -22,9 +22,10 @@ Evaluation of the HTS gene panel for heritable connective tissue disorders at AM
 
  
 24th of May (green auditorium)
-* 1330: Mari Spildrejorde: Human Embryonic Stem Cells as a Model for Paracetamol Induced Epigenetic Deregulation and Neurotoxicity
-* 1400: Haakon Egdetveit Nustad: Genetic Analysis Workshop 20: QC and heritability in DNA methylation data
-* 1430 Alice Popejoy: Phenome-Wide Association Studies (PheWAS) with EHR and Clinical Research Data
+* 1330 Alice Popejoy: Phenome-Wide Association Studies (PheWAS) with EHR and Clinical Research Data
+* 1400: Mari Spildrejorde: Human Embryonic Stem Cells as a Model for Paracetamol Induced Epigenetic Deregulation and Neurotoxicity
+* 1430: Haakon Egdetveit Nustad: Genetic Analysis Workshop 20: QC and heritability in DNA methylation data
+
  
 21st of June (green auditorium)
 * Lie
