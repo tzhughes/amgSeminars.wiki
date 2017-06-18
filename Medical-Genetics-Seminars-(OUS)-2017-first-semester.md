@@ -29,7 +29,7 @@ Evaluation of the HTS gene panel for heritable connective tissue disorders at AM
  
 21st of June (green auditorium)
 * Lie
-* Hughes
+
 
 
 
