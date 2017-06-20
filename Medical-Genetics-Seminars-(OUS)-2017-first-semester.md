@@ -27,8 +27,9 @@ Evaluation of the HTS gene panel for heritable connective tissue disorders at AM
 * 1430: Haakon Egdetveit Nustad: Genetic Analysis Workshop 20: QC and heritability in DNA methylation data
 
  
-21st of June (green auditorium)
-* Lie
+21st of June (green auditorium) @ 1330
+* Kari Guderud: RRBS in CD4+ T-cells - obstacles, including index hopping
+* Hanna Helgeland: Transcriptome profiling of human thymic T cells
 
 
 
