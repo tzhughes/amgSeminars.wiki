@@ -32,17 +32,16 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 To group leaders:
 * Slots allocated to groups and group leaders then nominate speakers from within their group
-* Number of slots per group proportional to group size
 * Groups can swap slots if allocated slot does not fit (you can do this by editing this page, you will need a github account)
 
 To speakers:
-* Half an hour talk + 15 mins of questions and a little break
+* Plan for a 30-40 min talk + at least 5 mins of questions and a little break
 * Presentations should be pedagogical in the sense that they should be understandable to **geneticists** outside the research group.
 * **Speakers to fill in the title of their talk on this page by the monday morning preceeding the talk.** You do this by first registering for GitHub (takes 20 secs), then by clicking the "edit" and writing in the title and clicking "save".
 
 To everybody:
 * Important to try to keep to limit your talk to the time allocated.
-* Compulsory attendance for everybody in FoU - for the talks, not the lunch :)
+* Compulsory attendance for everybody in FoU
 * **Important**: the meetings are sometimes at Ullevål and sometimes at Forskningsveien. Please do not turn up at the wrong place.
 
 ### How to travel between the two sites
