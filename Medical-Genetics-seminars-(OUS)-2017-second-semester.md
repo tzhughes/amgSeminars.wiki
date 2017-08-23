@@ -9,19 +9,19 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 
 
-27th of September
+27th of September - Seminar room on 2nd floor of bygg 25 @ Ullevål
 * Eirik
 * Robert
 
-25th of October
+25th of October - Green auditorium @ Ullevål
 * Benedicte Paus
 * Kaja
 
-22nd of November
+22nd of November - Green auditorium @ Ullevål
 * Srdjan
 * Benedicte Lie
 
-20th of December
+20th of December - Green auditorium @ Ullevål
 * Simon
 * Pål
 
