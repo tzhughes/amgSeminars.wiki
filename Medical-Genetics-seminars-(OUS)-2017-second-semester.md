@@ -14,7 +14,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 * 1415: Robert
 
 25th of October - Green auditorium @ Ullevål
-* 1330: Benedicte Paus
+* 1330: Benedicte Paus - PhD student Thy-Thy Vanem will present: "Survival, causes of death and cardiovascular pathology in patients with Marfan syndrome"
 * 1415: Kaja
 
 22nd of November - Green auditorium @ Ullevål
