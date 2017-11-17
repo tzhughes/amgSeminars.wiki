@@ -19,7 +19,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 22nd of November - Green auditorium @ Ullevål
 * 1330: Thilini Gamage, PhD-student, will present: «Stim1 R304W causes distinct muscle, haematological and bone phenotypes in mice»
-* 1350: Emma Lengle, Student at "Forskerlinjen", will present: «Skeletal anomalities in Stim1 R304W mice»
+* 1350: Emma Lengle, Student at "Forskerlinjen", will present: «Skeletal anomalies in Stim1 R304W mice»
 * 1415: Benedicte Lie
 
 20th of December - Green auditorium @ Ullevål
