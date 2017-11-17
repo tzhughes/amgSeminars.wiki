@@ -10,7 +10,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 
 27th of September - Seminar room on 2nd floor of bygg 25 @ Ullevål
-* 1330: Eirik
+* 1330: Srdjan
 * 1415: Robert
 
 25th of October - Green auditorium @ Ullevål
@@ -18,7 +18,8 @@ If you want to get updates of when the seminars will take place, sign up for the
 * 1415: Kaja Selmer - PhD student Siri Rydning  "A journey through the clinical and molecular history of a family with early onset neurodegenerative disorder"
 
 22nd of November - Green auditorium @ Ullevål
-* 1330: Srdjan
+* 1330: Thilini Gamage, PhD-student, will present: «Stim1 R304W causes distinct muscle, haematological and bone phenotypes in mice»
+* 1350: Emma Lengle, Student at "Forskerlinjen", will present: «Skeletal anomalities in Stim1 R304W mice»
 * 1415: Benedicte Lie
 
 20th of December - Green auditorium @ Ullevål
