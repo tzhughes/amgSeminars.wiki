@@ -25,7 +25,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 20th of December - Green auditorium @ Ullevål
 * 1330: Simon
-* 1415: Pål
+* 1415: Pål: Mozart, Heissenberg, Oviedo, biological citizenship, BRCA2 c.68-7T>A and Fylkesmannen
 
 
 
