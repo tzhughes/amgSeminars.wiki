@@ -24,7 +24,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 * 1435: Marte Viken: Potential functional SNPs and ERAP2 Expression
 
 20th of December - Green auditorium @ Ullevål
-* 1330: Simon
+* 1330: Simon and Joey: "miRNAs in motion – Improving understanding of miRNA definition and function"
 * 1415: Pål: Mozart, Heissenberg, Oviedo, biological citizenship, BRCA2 c.68-7T>A and Fylkesmannen
 
 
