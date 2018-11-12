@@ -25,8 +25,8 @@
 - Conferences attended and future
 - PhD defences
 - Upcoming speakers
- - 19.nov: Endalk (NSC/Robert)
- - 26.nov: Sigrid (Kaja)
- - 03.des: T.B.A (Srdjan)
- - 10.des: Kristina (Robert)
- - 17.des: Dulika (Eirik)
+  - 19.nov: Endalk (NSC/Robert)
+  - 26.nov: Sigrid (Kaja)
+  - 03.des: T.B.A (Srdjan)
+  - 10.des: Kristina (Robert)
+  - 17.des: Dulika (Eirik)
