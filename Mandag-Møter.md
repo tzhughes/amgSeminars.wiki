@@ -1,5 +1,3 @@
-# Monday meetings
-
 **New people / people leaving**
 
 **Papers published**
