@@ -7,7 +7,7 @@
 
 **Funding**
 - Grants awarded
-- Grant deadlines and årshjul
+- [Grant deadlines and årshjul](http://www.tiki-toki.com/timeline/entry/736150/External-grant-deadlines/)
 
 **Social events**
 - Christmas party: deadline 15 nov.
