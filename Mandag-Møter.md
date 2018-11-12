@@ -22,7 +22,7 @@
 - Wednesday meetings and invited speakers
 - Conferences attended and future
 - PhD defences
-- Upcoming speakers
+- Upcoming speakers - Remember to announce title by Friday
   - 19.nov: Endalk (NSC/Robert)
   - 26.nov: Sigrid (Kaja)
   - 03.des: T.B.A (Srdjan)
