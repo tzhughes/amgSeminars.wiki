@@ -1,7 +1,7 @@
 **New people / people leaving**
 
 **Papers published**
-- [search pubmed](https://www.ncbi.nlm.nih.gov/pubmed/?term=(undlien%2C+erik+OR+frengen%2C+eirik+OR+djurovic%2C+srdjan+OR+lyle%2C+robert+OR+lie%2C+benedicte+OR+hughes%2C+timothy+OR+iversen%2C+nina+OR+rayner%2C+simon+OR+eiklid%2C+kristin+OR+gilfillan%2C+gregor)+AND+oslo)
+- [search pubmed](https://www.ncbi.nlm.nih.gov/pubmed/?term=(undlien%2C+erik+OR+selmer%2C+kaja+OR+frengen%2C+eirik+OR+djurovic%2C+srdjan+OR+lyle%2C+robert+OR+lie%2C+benedicte+OR+hughes%2C+timothy+OR+iversen%2C+nina+OR+rayner%2C+simon+OR+eiklid%2C+kristin+OR+gilfillan%2C+gregor)+AND+oslo)
 
 **Funding**
 - Grants awarded
