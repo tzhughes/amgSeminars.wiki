@@ -23,7 +23,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 * 1430: Cancer section
 * 1515: Vesla group
 
-# Second semester 2019
+### Second semester 2019
 
 28th of August - Forskningsveien
 * 1430: Clinical section
