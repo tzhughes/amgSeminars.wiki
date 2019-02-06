@@ -12,41 +12,34 @@ If you want to get updates of when the seminars will take place, sign up for the
 * 1515: "Diagnostic genetic testing of newly diagnosed breast cancer patients in South Eastern Norway" by Eli Marie Grindedal
 
 27th of March - Green auditorium @ Ullevål
-* 1430: Clinical section
-* 1515: Undlien group
+* 1430: Undlien group
+* 1515: Clinical section
 
 8th of May - Forskningsveien
-* 1430: Clinical section
-* 1515: Benedicte Lie group
+* 1430: Benedicte Lie group
+* 1515: Clinical section
 
 19th of June - Green auditorium @ Ullevål
-* 1430: Cancer section
-* 1515: Vesla group
+* 1430: Vesla group
+* 1515: Cancer section
 
 ### Second semester 2019
 
 28th of August - Forskningsveien
-* 1430: Clinical section
-* 1515: Eirik Frengen group
+* 1430: Eirik Frengen group
+* 1515: Clinical section
 
 9th of October - Ullevål
-* 1430: Cancer section
-* 1515: Srdjan Djurovic group
+* 1430: Srdjan Djurovic group
+* 1515: Cancer section
 
 20th of November - Forskningsveien
-* 1430: Cancer section
-* 1515: Robert Lyle group
+* 1430: Robert Lyle group
+* 1515: Cancer section
 
 18th of December - Ullevål
-* 1430: Clinical section
-* 1515: Simon Rayner group
-
-
-
-
-
-
-
+* 1430: Simon Rayner group
+* 1515: Clinical section
 
 ### How it works
 
