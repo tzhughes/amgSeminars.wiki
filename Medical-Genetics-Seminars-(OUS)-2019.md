@@ -45,7 +45,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 The format is as follows:
 * There will be talks approximately every 6 weeks, alternating between forskningsveien and Ullevål.
-* There will be two talks at each meeting (40 mins each): one clinical talk (given by either Seksjon for Arvelig Kreft or Seksjon for Klinisk Genetikk) and one talk given by Seksjon for Forskning og Utvikling.
+* There will be two talks at each meeting (40 mins each including questions): one clinical talk (given by either Seksjon for Arvelig Kreft or Seksjon for Klinisk Genetikk) and one talk given by Seksjon for Forskning og Utvikling.
   * The clinical talk will typically be either a presentation of research results or plans, or of interesting unsolved cases where the Research section may be able to help out.
   * The FoU talk will be about the research in the group. Note that this means that each research group will on average only present once a year.
 * For research-based talks it is important to devote sufficient time to presenting the background for the research in a pedagogical way so that the material is accessible and interesting to a broad audience. A good example of the level of background versus detail would be what is typically seen in a doctoral defence presentation.
