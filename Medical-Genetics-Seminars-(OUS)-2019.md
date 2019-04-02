@@ -11,12 +11,13 @@ If you want to get updates of when the seminars will take place, sign up for the
 * 1430: "Assessment of the role of the thymic transcriptome in genetic predisposition to autoimmune diseases" Ingvild Gabrielsen (Benedicte Lie Group)
 * 1515: "Diagnostic genetic testing of newly diagnosed breast cancer patients in South Eastern Norway" by Eli Marie Grindedal
 
-27th of March - Green auditorium @ Ullevål
-* 1430: Undlien group
-* 1515: Clinical section
+3rd of April - Green auditorium @ Ullevål
+* 1430: “Severe neurodevelopmental disorder in a highly consanguineous family” by Kristin Vinorum and Magnus D. Vigeland
+* 1450: “Siblings with retinitis pigmentosa, intellectual disability and consanguineous parents” by Kathrine Bjørgo
+* 1520: "Digital Solutions for Genomic Medicine" by Tony Håndstad
 
 8th of May - Forskningsveien
-* 1430: Benedicte Lie group
+* 1: Benedicte Lie group
 * 1515: Clinical section
 
 19th of June - Green auditorium @ Ullevål
