@@ -17,11 +17,11 @@ If you want to get updates of when the seminars will take place, sign up for the
 * 1520: "Digital Solutions for Genomic Medicine" by Tony Håndstad
 
 8th of May - Forskningsveien
-* 1: Benedicte Lie group
+* 1430: Benedicte Lie group
 * 1515: Clinical section
 
 19th of June - Green auditorium @ Ullevål
-* 1430: Vesla group
+* 1430: Vessela group
 * 1515: Cancer section
 
 ### Second semester 2019
