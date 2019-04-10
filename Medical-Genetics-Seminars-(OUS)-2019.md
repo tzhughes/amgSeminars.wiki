@@ -19,8 +19,8 @@ If you want to get updates of when the seminars will take place, sign up for the
 8th of May - Forskningsveien
 * 1430: "Karakterisering av norske FV mangel pasienter" by Nina Iversen
 * 1515: Clinical section
- * "Om mitokondriesykdom og en pasient" by Kristoffer Søberg
- * "En kasuistikk" by Madeleine Fannemel
+  * "Om mitokondriesykdom og en pasient" by Kristoffer Søberg
+  * "En kasuistikk" by Madeleine Fannemel
 
 19th of June - Green auditorium @ Ullevål
 * 1430: Vessela group
