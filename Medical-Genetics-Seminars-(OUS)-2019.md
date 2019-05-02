@@ -23,7 +23,7 @@ If you want to get updates of when the seminars will take place, sign up for the
   * "En kasuistikk" by Madeleine Fannemel
 
 19th of June - Green auditorium @ Ullevål
-* 1430: Vessela group
+* 1430: Vessela group: "On the usefulness of OMICS in clinical setting"
 * 1515: Cancer section
 
 ### Second semester 2019
