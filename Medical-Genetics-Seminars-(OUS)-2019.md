@@ -17,10 +17,10 @@ If you want to get updates of when the seminars will take place, sign up for the
 * 1520: "Digital Solutions for Genomic Medicine" by Tony Håndstad
 
 8th of May - Forskningsveien
-* 1430: "Karakterisering av norske FV mangel pasienter" by Nina Iversen
+* 1430: "Parahemophilia: Characterization of coagulation factor V mutations in Norwegian patients" by Nina Iversen
 * 1515: Clinical section
   * "Om mitokondriesykdom og en pasient" by Kristoffer Søberg
-  * "En kasuistikk" by Madeleine Fannemel
+  * "Stroke-like episodes in an eight year old boy" by Kristoffer Søberg
 
 19th of June - Green auditorium @ Ullevål
 * 1430: Vessela group: "On the usefulness of OMICS in clinical setting"
