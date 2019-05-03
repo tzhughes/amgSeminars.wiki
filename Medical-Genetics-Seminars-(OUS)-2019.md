@@ -24,7 +24,7 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 19th of June - Green auditorium @ Ullevål
 * 1430: Vessela group: "On the usefulness of OMICS in clinical setting"
-* 1515: Cancer section
+* 1515: Josef Getz (Invited guest of Petter Strømme) "Redefining Cerebral Palsy as a Genetic Neurodevelopmental Spectrum Disorder"
 
 ### Second semester 2019
 
