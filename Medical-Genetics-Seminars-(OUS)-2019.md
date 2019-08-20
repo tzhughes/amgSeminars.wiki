@@ -26,8 +26,8 @@ If you want to get updates of when the seminars will take place, sign up for the
 
 ### Second semester 2019
 
-28th of August - Forskningsveien
-* 1430: Eirik Frengen group
+18th of September - Forskningsveien
+* 1430: Eirik Frengen group (Guest speaker: Peter Strømme)
 * 1515: Clinical section
 
 9th of October - Ullevål
