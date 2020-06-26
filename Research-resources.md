@@ -26,6 +26,28 @@
   * http://blogs.nature.com/methagora/
   * http://blogs.nature.com/methagora/2013/09/how-to-write-a-cover-letter.html
 
+## Writing 
+
+* Expert writing for other experts is not like other writing.
+  * https://www.youtube.com/watch?v=vtIzMaLkCaM&t=2943s I think he has many good points. Of course, once one has writen a number of papers and had them peer-reviewed, none of this is totally new. But, to someone starting a PhD, I think the kind of information, that this guy provides, might accelerate a path to good scientific writing.
+* Another good one with a slightly different perspective: https://www.youtube.com/watch?v=jLPCdDp_LE0&t=2536s
+
+## Getting papers reviewed and published
+
+* Writing a cover letter - got some links above
+* Compiling a list of suggested reviewers: get key points from my presentation.
+* How to respond to reviewer comments in a resubmission: https://twitter.com/DrBreaky/status/1273842646377566214?s=20
+* How to appeal a rejection decision:  https://threadreaderapp.com/thread/1273632533129945095.html
+
+## Helpful habits
+
+* Don't get stuck at one end of the behavioural spectrum
+  * Learning how to switch between working on small details to working on the big picture
+  * Know when to switch between working on many things (keeping several things moving forward) and focusing on one project and getting it finished.
+
+* Try to read one article per week
+
+
 ## Ethics
 
 * An [article](https://www.etikkom.no/Aktuelt/Aktuelt/Nyheter/2014/Debatt-Skap-bevissthet-om-forskningsetikk/) emphasasing the importance of making students aware of research ethics.  The article contains several interesting references 
