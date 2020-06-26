@@ -22,9 +22,6 @@
 * Good graphs
   * ggplot2
   * Bang Wong's points of view column in Nature Methods (http://clearscience.info/wp/?p=546)
-* Cover letter in paper submission
-  * http://blogs.nature.com/methagora/
-  * http://blogs.nature.com/methagora/2013/09/how-to-write-a-cover-letter.html
 
 ## Writing 
 
@@ -32,9 +29,11 @@
   * https://www.youtube.com/watch?v=vtIzMaLkCaM&t=2943s I think he has many good points. Of course, once one has writen a number of papers and had them peer-reviewed, none of this is totally new. But, to someone starting a PhD, I think the kind of information, that this guy provides, might accelerate a path to good scientific writing.
 * Another good one with a slightly different perspective: https://www.youtube.com/watch?v=jLPCdDp_LE0&t=2536s
 
-## Getting papers reviewed and published
+## Getting papers submitted, reviewed and published
 
-* Writing a cover letter - got some links above
+* Cover letter in paper submission
+  * http://blogs.nature.com/methagora/
+  * http://blogs.nature.com/methagora/2013/09/how-to-write-a-cover-letter.html
 * Compiling a list of suggested reviewers: get key points from my presentation.
 * How to respond to reviewer comments in a resubmission: https://twitter.com/DrBreaky/status/1273842646377566214?s=20
 * How to appeal a rejection decision:  https://threadreaderapp.com/thread/1273632533129945095.html
