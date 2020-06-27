@@ -4,7 +4,7 @@
 
 ## PhD at UiO rules, regulations, and disputas
 
-* Admission to the PhD program
+* Admission to the PhD program at UiO: https://www.med.uio.no/english/research/phd/application/how-to-apply/
 * Half-way assessment
 * Thesis submission
   * Formal requirements: link to document
