@@ -81,3 +81,73 @@ http://cryptogenomicon.wordpress.com/2014/11/01/high-throughput-sequencing-for-n
 * Geir Kjetil Sandve et al Ten Simple Rules for Reproducible Computational Research http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.1003285
 * Greg Wilson et al, Best Practices for Scientific Computing http://www.plosbiology.org/article/info%3Adoi%2F10.1371%2Fjournal.pbio.1001745
 
+## Notes on the research process
+
+
+### Picking a project
+
+An analogy is that you have the possibility to pick between different landscapes in which to spend 3 years looking for a treasure. What should you consider when making the decision to start a search:
+* Will I enjoy looking for a treasure? This is important as it is not guaranteed that the treasure can be found and you don't have to pick any of the landscapes. You could just decline the challenge.
+* Which of the landscapes actually contain a treasure at all?
+* Is the treasure worth finding?
+* Am I equipped to navigate the landscape and thus am likely to find the treasure if it is there?
+
+Translated in terms that are more directly relevant to a natural sciences PhDs:
+* Do you really want to do a PhD? Do you think you will enjoy the process, which includes a number of tests along the way include paper writing, thesis writing, and defence.
+* The underlying hypothesis of the work is solid. It is very challenging to get negative results published and it can be quite demotivating to have to write up negative results, so it should be a solid chance that the hypothesis is true. The results that the hypothesis builds on should be close to facts and not just tentative results with weak statistical support. unfornately there are lots of false positive results in the litterature due to publication of results with low statistical support and little replication.
+* Testing the hypothesis is a worthwhile pursuit either because you are motivated by the process (the hunt) or by the result (find). Ideally one should be motivated by both.
+* You can acquire the measurements you need (e.g. the appropriate tech is available).
+* Experiments are designed in such a way that the hypothesis can be properly tested e.g. you have data on possible confounders so that you can control for them.
+* You have the skills to work in the environment or you can rapidly acquire them or you can get help from others (collaborators).
+* You have a large enough sample size that you have the power to reject the null hypothesis of no effect. In medical research, this is often a problem.
+
+### Picking a group
+
+Things that are important in a research group:
+* Skills and expertise
+* Infrastructure and methods (technology)
+* Samples from which data can be generated
+* Collaborators that can provide: another point of view. other exertise, techniques, or samples.
+* Ideas
+
+Ideas >> experiments >> DATA >> analysis >> INFORMATION / results
+
+
+### The mess of a project
+
+Uri Alon - Why science demands a leap into the unknown
+TED talk: https://www.ted.com/talks/uri_alon_why_science_demands_a_leap_into_the_unknown?language=en
+
+Nice talk on the process of doing science. It is particularly relevant to PhD students who inevitably go through phases were progress and the path ahead is not entirely clear.
+
+### Villani - Birth of a theorem - Theoremes vivants
+
+Talk at the Royal Institution: https://www.youtube.com/watch?v=yYwydG_aHPE
+
+Ingredients for growth of ideas
+* Documentation: always build on the work of predecessors
+* Motivation: most important ingredient of all
+* Environment: there is no such thing as an isolated scientist, it always take place in a cultural and scientific environment
+* Communication: between collaborators - face to face, email, telephone
+* Constraints: are very important for creativity, If you don't have the constraints, you are not motivated to find something new.
+* The combination of intuition and hard work, or rather the alternating between hard work and relaxation where the subconcious of the brain can give rise to intuition.
+* Luck and perseverance: you need to persevere through failure, so that there is time for luck to come your way
+
+### Anne St Raymond: (in French) L'autre, l'empêcheur de tourner en rond.
+
+https://m.youtube.com/watch?v=UxxwvQy_nSI
+
+The other (or collaborators), the preventor of going round in circles:
+* You have to communicate with them, so they force you to formulate your thoughts. This in itself can help you get out of a mental trap all on your own. 
+* Collaborators have different thoughts
+* Different skills and machines
+
+African saying: alone you go faster, together we go further
+"If you want to go quickly, go alone. If you want to go far, go together"
+
+
+
+
+
+
+
