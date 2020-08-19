@@ -23,11 +23,11 @@ If you want to get updates of when the seminars will take place, sign up for the
 * Klinikk: arvelig kreft
 
 21. okt - ullevål
-* FoU: Robert
+* FoU: Eirik
 * Klinikk: arvelig kreft
 
 25. nov - forskningsveien
-* FoU: Eirik
+* FoU: Robert
 * Klinikk: Klinisk
 
 ### How it works
