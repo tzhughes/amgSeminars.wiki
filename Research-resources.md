@@ -99,7 +99,7 @@ Translated in terms that are more directly relevant to a natural sciences PhDs:
 * You can acquire the measurements you need (e.g. the appropriate tech is available).
 * Experiments are designed in such a way that the hypothesis can be properly tested e.g. you have data on possible confounders so that you can control for them.
 * You have the skills to work in the environment or you can rapidly acquire them or you can get help from others (collaborators).
-* You have a large enough sample size that you have the power to reject the null hypothesis of no effect. In medical research, this is often a problem.
+* You have a large enough sample size that you have the power to reject the null hypothesis of no effect. In medical research, under-powered studies are unfortunately common.
 
 ### Picking a group
 
