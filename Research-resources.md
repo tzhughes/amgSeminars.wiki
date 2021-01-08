@@ -10,7 +10,7 @@
   * Formal requirements: link to document
   * Some statistics and a warning: https://www.uio.no/english/for-employees/unitpages/med/news/current-matters/2018/phd-theses-and-dissertations.html
   * Advice on writing the synopsis: Ludvig's unofficial advice >> try to find link or post document
-  * Instructions to the opponents: as with any assessment, it is wise to know what the criteria for the assessment are. Link to the document
+  * Instructions to the opponents: as with any assessment, it is wise to know what the criteria for the assessment are. https://www.uio.no/english/about/regulations/research/doctoral-degree/drgrbedeng.html
 
 ## Publications
 
