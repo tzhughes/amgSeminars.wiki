@@ -34,7 +34,7 @@ Ideas >> experiments >> DATA >> analysis >> INFORMATION / results
 
 
 
-## How to work - ethics, tips & tricks, habits, ways to think
+## How to work - ethics, tips & tricks, habits, ways to think, culture
 
 ### Ethics
 
@@ -53,13 +53,12 @@ Ideas >> experiments >> DATA >> analysis >> INFORMATION / results
 * Know when it is time to "kill" a project: many researchers fall in love with their projects to such an extent that they don't know when to "kill" a project that is in fact "doomed".
 * Try to read one article per week: this helps one to stay up to date with the litterature.
 
-
-## Cultural challenges
+### Cultural challenges
 
 * Hierarchy / lack of hierarchy.
 * In an environment with little hierarchy, it can sometimes become confusing who and when a decision has actually been made.
 
-## Work methods for the computational biologist
+### Work methods for the computational biologist
 
 * Biologists and computer science
 http://cryptogenomicon.wordpress.com/2014/11/01/high-throughput-sequencing-for-neuroscience/
