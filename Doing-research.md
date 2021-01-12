@@ -43,7 +43,7 @@ Ideas >> experiments >> DATA >> analysis >> INFORMATION / results
 * Special clinical requirements.
 * Vancouver rules
 
-### Psychological tips and tricks
+### Psychological tips and tricks / work habits
 
 * One should persue a question with the most relevant techniques. One should not become bound to a technique i.e. don't fall in the trap: "if all you have is a hammer, everything looks like a nail" from Abraham Maslow's The Psychology of Science
 * Don't get stuck at one end of the behavioural spectrum
