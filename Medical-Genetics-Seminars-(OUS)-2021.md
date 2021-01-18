@@ -2,9 +2,6 @@ Don't forget to read the "How it works section" further down on this page.
 
 If you want to get updates of when the seminars will take place, sign up for the mailing list fouseminaramg@medisin.uio.no
 
-
-### How it works
-
 February: 10 (or 17) - germ line
 March: 10 or 17 - cancer
 April: 14 or 21 - germ line
@@ -13,6 +10,10 @@ May: 19 or 26 - cancer
 Sept: 15 or 22 - germ line
 Oct: 13 or 20 - cancer
 Nov: 10 or 17 - germ line
+
+### How it works
+
+
 
 The format is as follows:
 * There will be talks approximately every 6 weeks, alternating between forskningsveien and Ullevål.
