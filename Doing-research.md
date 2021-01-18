@@ -91,20 +91,19 @@ http://cryptogenomicon.wordpress.com/2014/11/01/high-throughput-sequencing-for-n
 * Cover letter in paper submission
   * http://blogs.nature.com/methagora/
   * http://blogs.nature.com/methagora/2013/09/how-to-write-a-cover-letter.html
-* Compiling a list of suggested reviewers: get key points from my presentation.
+* Compiling a list of suggested reviewers (source: Methods in Ecology and Evolution https://methodsblog.com/2015/10/15/preferred-reviewers/)
+  * Make sure your list has a wide coverage of the field: «we are always looking for papers that will be of interest to significant number of our readers»
+  * Suggest reviewers from around the world
+  * Include some field-leading experts with specific interest in your topic: «choosing one or two experts shows that you are confident your manuscript will stand up to intense scrutiny»
+  * Have at least one Early Career Researcher on your list
+    * Quality review
+    * Delivered on time
+  * Most importantly, EXPLAIN YOUR CHOICES: for example provide information on which reviewers are established experts and which are early career.
+  * My view: provide more than the required minimum number of reviewers as many suggested reviewers are likely to decline to review.
 * How to respond to reviewer comments in a resubmission: https://twitter.com/DrBreaky/status/1273842646377566214?s=20
 * How to appeal a rejection decision:  https://threadreaderapp.com/thread/1273632533129945095.html
 
-Source: Methods in Ecology and Evolution https://methodsblog.com/2015/10/15/preferred-reviewers/
 
-* Make sure your list has a wide coverage of the field: «we are always looking for papers that will be of interest to significant number of our readers»
-* Suggest reviewers from around the world
-* Include some field-leading experts with specific interest in your topic: «choosing one or two experts shows that you are confident your manuscript will stand up to intense scrutiny»
-* Have at least one Early Career Researcher on your list
-  * Quality review
-  * Delivered on time
-* Most importantly, EXPLAIN YOUR CHOICES: for example provide information on which reviewers are established experts and which are early career.
-* My view: provide more than the required minimum number of reviewers as many suggested reviewers are likely to decline to review.
 
 
 ## General information on generating new ideas
