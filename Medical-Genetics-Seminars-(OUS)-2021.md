@@ -2,35 +2,17 @@ Don't forget to read the "How it works section" further down on this page.
 
 If you want to get updates of when the seminars will take place, sign up for the mailing list fouseminaramg@medisin.uio.no
 
-4. mars - forskningsveien
-* FoU: Simon
-* Klinikk: Arvelig kreft
-
-22. April - ullevål
-* FoU: Vessela
-* Klinikk: Arvelig kreft
-
-13. mai - forskningsveien
-* FoU: Srdjan
-* Klinikk: Klinisk (PROS)
-
-10. juni - ullevål
-* FoU: Dag
-* Klinikk: Klinisk
-
-2. sept - forskningsveien
-* FoU: Benedicte/Nina
-* Klinikk: arvelig kreft
-
-21. okt - ullevål
-* FoU: Eirik
-* Klinikk: arvelig kreft
-
-25. nov - forskningsveien
-* FoU: Robert
-* Klinikk: Klinisk
 
 ### How it works
+
+February: 10 (or 17) - germ line
+March: 10 or 17 - cancer
+April: 14 or 21 - germ line
+May: 19 or 26 - cancer
+
+Sept: 15 or 22 - germ line
+Oct: 13 or 20 - cancer
+Nov: 10 or 17 - germ line
 
 The format is as follows:
 * There will be talks approximately every 6 weeks, alternating between forskningsveien and Ullevål.
