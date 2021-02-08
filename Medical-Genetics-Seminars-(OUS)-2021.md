@@ -3,28 +3,28 @@ Don't forget to read the "How it works section" further down on this page.
 If you want to get updates of when the seminars will take place, sign up for the mailing list fouseminaramg@medisin.uio.no
 
 March: 10th
-* 1430 Research: Arnoldo Frigessi to present the statistical Research Support Services at Oslo Centre for Biostatistics & Epidemiology (OCBE❭ at OUS and UiO
-* 1515 Clinical talk: cancer
+* 1430 Research section: Arnoldo Frigessi to present the statistical Research Support Services at Oslo Centre for Biostatistics & Epidemiology (OCBE❭ at OUS and UiO
+* 1515 Clinical section: cancer
 
 April: 14th
-* 1430 Research: Simon Rayner
-* 1515 Clinical talk: germ line
+* 1430 Research section: Simon Rayner
+* 1515 Clinical section: germ line
 
 May: 19th
-* 1430 Research: Janna Saarela from NCMM (guest of Vessela Kristensen)
-* 1515  Clinical talk: cancer
+* 1430 Research section: Janna Saarela from NCMM (guest of Vessela Kristensen)
+* 1515  Clinical section: cancer
 
 Sept: 15th
-* 1430 Research: Srdjan Djurovic
-* 1515 Clinical talk: germ line
+* 1430 Research section: Srdjan Djurovic
+* 1515 Clinical section: germ line
 
 Oct: 13th
-* 1430 Research: Dag Undlien
-* 1515  Clinical talk: cancer
+* 1430 Research section: Dag Undlien
+* 1515  Clinical section: cancer
 
 Nov: 10th
-* 1430 Research: Benedicte Lie
-* 1515  Clinical talk: germ line 
+* 1430 Research section: Benedicte Lie
+* 1515  Clinical section: germ line 
 
 ### How it works
 
