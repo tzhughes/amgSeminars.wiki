@@ -2,14 +2,29 @@ Don't forget to read the "How it works section" further down on this page.
 
 If you want to get updates of when the seminars will take place, sign up for the mailing list fouseminaramg@medisin.uio.no
 
-* February: 10 (or 17) - germ line
-* March: 10 or 17 - cancer
-* April: 14 or 21 - germ line
-* May: 19 or 26 - cancer
+March: 10th
+* 1430 Research: Arnoldo Frigessi to present the statistical Research Support Services at Oslo Centre for Biostatistics & Epidemiology (OCBE❭ at OUS and UiO
+* 1515 Clinical talk: cancer
 
-* Sept: 15 or 22 - germ line
-* Oct: 13 or 20 - cancer
-* Nov: 10 or 17 - germ line
+April: 14th
+* 1430 Research: Simon Rayner
+* 1515 Clinical talk: germ line
+
+May: 19th
+* 1430 Research: Janna Saarela from NCMM (guest of Vessela Kristensen)
+* 1515  Clinical talk: cancer
+
+Sept: 15th
+* 1430 Research: Srdjan Djurovic
+* 1515 Clinical talk: germ line
+
+* Oct: 13th
+1430 Research: Dag Undlien
+1515  Clinical talk: cancer
+
+* Nov: 10th
+1430 Research: Benedicte Lie
+1515  Clinical talk: germ line 
 
 ### How it works
 
