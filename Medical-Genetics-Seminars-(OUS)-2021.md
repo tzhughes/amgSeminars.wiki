@@ -18,13 +18,13 @@ Sept: 15th
 * 1430 Research: Srdjan Djurovic
 * 1515 Clinical talk: germ line
 
-* Oct: 13th
-1430 Research: Dag Undlien
-1515  Clinical talk: cancer
+Oct: 13th
+* 1430 Research: Dag Undlien
+* 1515  Clinical talk: cancer
 
-* Nov: 10th
-1430 Research: Benedicte Lie
-1515  Clinical talk: germ line 
+Nov: 10th
+* 1430 Research: Benedicte Lie
+* 1515  Clinical talk: germ line 
 
 ### How it works
 
