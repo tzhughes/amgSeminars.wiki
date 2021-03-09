@@ -7,7 +7,7 @@ March: 10th
 * 1515 Clinical section: cancer
 
 April: 14th
-* 1430 Research section: Simon Rayner
+* 1430 Research section: Vessela guest from her RESCUER project
 * 1515 Clinical section: germ line
 
 May: 19th
