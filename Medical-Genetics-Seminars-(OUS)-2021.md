@@ -11,8 +11,8 @@ April: 14th
 * 1515 Clinical section: germ line
 
 May: 19th
-* 1430 Research section: Janna Saarela from NCMM (guest of Vessela Kristensen)
-* 1515  Clinical section: cancer
+* 1430 Clinical section: cancer
+* 1515 Research section: Janna Saarela from NCMM (guest of Vessela Kristensen)
 
 June 16th
 * 1430 Research section: Ove Solesvik, CEO, Oslo Science Park. GreidX: a novel technology for analytics in liquid biopsies (guest of Vessela Kristensen)
@@ -26,8 +26,8 @@ Oct: 13th
 * 1515  Clinical section: cancer
 
 Nov: 10th
-* 1430 Research section: Benedicte Lie
-* 1515  Clinical section: germ line 
+* 1430 Clinical section: germ line 
+* 1515 Research section: Benedicte Lie
 
 ### How it works
 
