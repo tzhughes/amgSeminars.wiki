@@ -7,8 +7,8 @@ March: 10th
 * 1515 Clinical section: cancer
 
 April: 14th
-* 1430 Research section: Oscar Rueda (guest of Vessela's from her RESCUER project)
-* 1515 Clinical section (germ line): Elin Tønne
+* 1430 Clinical section (germ line): Elin Tønne
+* 1515 Research section: Oscar Rueda (guest of Vessela's from her RESCUER project)
 
 May: 19th
 * 1430 Clinical section: cancer
