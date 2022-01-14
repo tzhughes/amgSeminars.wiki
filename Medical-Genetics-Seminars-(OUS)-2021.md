@@ -15,19 +15,19 @@ May: 19th
 * 1515 Research section: Janna Saarela from NCMM (guest of Vessela Kristensen)
 
 June 16th
-* 1430 Research section: Ove Solesvik, CEO, Oslo Science Park. GreidX: a novel technology for analytics in liquid biopsies (guest of Vessela Kristensen)
+* 1430 Research section: Ove Solesvik, CEO, Oslo Science Park. GreidX: a novel technology for analytics in liquid biopsies (guest of Vessela Kristensen) CANCELLED
 
 Sept: 15th
-* 1430 Research section: Srdjan Djurovic
-* 1515 Clinical section: germ line
+* 1430 Research section: Martin Falck (Hughes) - Talking about single-cell sequencing. With demos from our ongoing organoid projects
+* 1515 Clinical section: Ingrid Elisabeth Christophersen and Marie Falkenberg Smeland: A long and winding road - to syndromic cardiomyopathy
 
 Oct: 13th
-* 1430 Research section: Dag Undlien
-* 1515  Clinical section: cancer
+* 1430 Research section:  Dag Undlien and Magnus D. Vigeland - Automation of clinical genetic variant interpretation
+* 1515  Clinical section: Tone Vamre and Eli Marie Grindedal - Hereditary pancreatic cancer: Current research and unsolved mysteries.
 
 Nov: 10th
-* 1430 Clinical section: germ line 
-* 1515 Research section: Benedicte Lie
+* 1430 Clinical section: Fridny Heimsdottir - “FORCE: FOcal Refractory Childhood Epilepsy – A study of surgical treatment in Norway – aetiology and predictive factors”
+* 1515 Research section: Fatima Heinicke - "Towards personalised medicine in rheumatoid arthritis"
 
 ### How it works
 
