@@ -3,36 +3,36 @@ Don't forget to read the "How it works section" further down on this page.
 If you want to get updates of when the seminars will take place, sign up for the mailing list fouseminaramg@medisin.uio.no
 
 02.mar:
-* *1430 Cancer genetics talk*:  Nora Johansen "Cardiovascular risk, hip fracture and dementia after preventive oophorectomy in BRCA mutation carriers" (Nora Johansen is a gynecologist and a chief physician (overlege) at Sørlandet Sykehus, Arendal)
-* 15:15 FoU talk:  Robert Lyle - cancelled
+* **1430 Cancer genetics talk**:  Nora Johansen "Cardiovascular risk, hip fracture and dementia after preventive oophorectomy in BRCA mutation carriers" (Nora Johansen is a gynecologist and a chief physician (overlege) at Sørlandet Sykehus, Arendal)
+* **15:15 FoU talk**:  Robert Lyle - cancelled
 
 06.apr:
-* 1430 Germ line genetics talk: Thea Bismo Strøm (Heart genetics) "Unit for cardiac and cardiovascular genetics, Cellular cholesterol metabolism"
-* 1515 FoU talk: Gregor Gilfillan with Eli Marie Grindedal, Ragnhild Aaløkken and Arvind Sundaram "Structural variant causing Lynch Syndrome detected by Bionano optical genome mapping & long-read sequencing”
+* **1430 Germ line genetics talk**: Thea Bismo Strøm (Heart genetics) "Unit for cardiac and cardiovascular genetics, Cellular cholesterol metabolism"
+* **1515 FoU talk**: Gregor Gilfillan with Eli Marie Grindedal, Ragnhild Aaløkken and Arvind Sundaram "Structural variant causing Lynch Syndrome detected by Bionano optical genome mapping & long-read sequencing”
 
 11.mai:
-* 1430 Cancer genetics talk: TBA
-* 1515 FoU talk: Dag Undlien / Magnus Vigeland
+* **1430 Cancer genetics talk**: TBA
+* **1515 FoU talk**: Dag Undlien / Magnus Vigeland
 
 08.jun:
-* 1430 FoU talk: Vessela Kristensen /Xavier Tekpli /Nina  Iversen (FoU)
-* 1515 germ line genetics talk: TBA	
+* **1430 FoU talk**: Vessela Kristensen /Xavier Tekpli /Nina  Iversen (FoU)
+* **1515 germ line genetics talk**: TBA	
 
 17.aug:
-* 1430 Germ line genetics talk: TBA
-* 1515 FoU talk: Simon Rayner
+* **1430 Germ line genetics talk**: TBA
+* **1515 FoU talk**: Simon Rayner
 
 21.sep
-* 1430 Fou talk: Eirik Frengen / Doriana Misceo
-* 1515 Cancer genetics talk: TBA
+* **1430 Fou talk**: Eirik Frengen / Doriana Misceo
+* **1515 Cancer genetics talk**: TBA
 
 02.nov:
-* 1430 germline genetics talk: TBA
-* 1515 FoU talk: Benedicte Lie /Marte Viken
+* **1430 germline genetics talk**: TBA
+* **1515 FoU talk**: Benedicte Lie /Marte Viken
 
 07.des:
-* 1430 FoU talk: Srdjan Djurovic /Tim Hughes / Ida Sønderby
-* 1515 Cancer genetics talk: TBA
+* **1430 FoU talk**: Srdjan Djurovic /Tim Hughes / Ida Sønderby
+* **1515 Cancer genetics talk**: TBA
 
 ### How it works
 
