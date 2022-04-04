@@ -3,7 +3,7 @@ Don't forget to read the "How it works section" further down on this page.
 If you want to get updates of when the seminars will take place, sign up for the mailing list fouseminaramg@medisin.uio.no
 
 02.mar:
-* 1430 Cancer genetics talk:  Nora Johansen "Cardiovascular risk, hip fracture and dementia after preventive oophorectomy in BRCA mutation carriers" (Nora Johansen is a gynecologist and a chief physician (overlege) at Sørlandet Sykehus, Arendal)
+* *1430 Cancer genetics talk*:  Nora Johansen "Cardiovascular risk, hip fracture and dementia after preventive oophorectomy in BRCA mutation carriers" (Nora Johansen is a gynecologist and a chief physician (overlege) at Sørlandet Sykehus, Arendal)
 * 15:15 FoU talk:  Robert Lyle - cancelled
 
 06.apr:
