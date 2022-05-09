@@ -11,8 +11,8 @@ If you want to get updates of when the seminars will take place, sign up for the
 * **1515 FoU talk**: Gregor Gilfillan with Eli Marie Grindedal, Ragnhild Aaløkken and Arvind Sundaram "Structural variant causing Lynch Syndrome detected by Bionano optical genome mapping & long-read sequencing”
 
 11.mai:
-* **1430 Cancer genetics talk**: TBA
-* **1515 FoU talk**: Dag Undlien / Magnus Vigeland
+* **1430 FoU talk**: Shakila Jabeen and Andliena Tahiri “Immunoprofiling in exosomes and free circulation» 
+* **1515 Cancer genetics talk**: Steffan Daniel Bos-Haugen « Clinical utility of genetic markers in estimation of risk of breast cancer” a collaboration project between the Cancer Genome Variation group (FoU) and the research group for Inherited Cancer (clinical) OUH - Research Group Inherited Cancer (ous-research.no)
 
 08.jun:
 * **1430 FoU talk**: Vessela Kristensen /Xavier Tekpli /Nina  Iversen (FoU)
