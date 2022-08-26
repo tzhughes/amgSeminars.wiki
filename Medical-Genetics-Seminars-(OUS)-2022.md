@@ -56,7 +56,7 @@ To everybody:
 * The exact addresses are:
   * Seksjon for forskning og utvikling: Ullevål sykehus, bygg 25, nord enden, 2. etasje
   * Seksjon for klinisk genetikk: Forskningsveien 2B ([exact details](http://www.oslo-universitetssykehus.no/omoss/avdelinger/medisinsk-genetikk/Sider/veien-til-oss.aspx)) 
-* You can take the Trikk from Ullevål to Blindern (this is free if you have your Ullevål ID with you)
+* You can take the Trikk from Ullevål to Gaustadalleen (this is free if you have your Ullevål ID with you) and walk for about 2 mins to Forskningsveien.
 * You can walk which if you take the shortcuts should not take more than 30 mins (or 10 mins if you cycle).
 
 ![screen shot 2013-08-26 at 09 33 51](https://f.cloud.github.com/assets/2466832/1024329/f98f3a3c-0e21-11e3-8b59-57e0233bcf1b.png)(link to google maps: http://goo.gl/maps/VHp1B)
