@@ -22,6 +22,17 @@ If you want to get updates of when the seminars will take place, sign up for the
 * **1430 Germ line genetics talk**: TBA
 * **1515 FoU talk**: Simon Rayner
 
+Speaker: Xuan Jiang
+Title: “Human cytomegalovirus: a neglected pathogen with a significant impact on public health”
+
+15.15
+Speaker: Sara Margrete Bøen Keim
+Title: “A homozygous pathogen variant in a gene known to cause dominant inheritance”
+
+
+
+
+
 21.sep
 * **1430 Fou talk**: Eirik Frengen / Doriana Misceo
 * **1515 Cancer genetics talk**: TBA
