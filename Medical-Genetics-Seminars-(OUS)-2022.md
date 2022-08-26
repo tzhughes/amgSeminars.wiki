@@ -15,8 +15,8 @@ If you want to get updates of when the seminars will take place, sign up for the
 * **1515 Cancer genetics talk**: Steffan Daniel Bos-Haugen « Clinical utility of genetic markers in estimation of risk of breast cancer” a collaboration project between the Cancer Genome Variation group (FoU) and the research group for Inherited Cancer (clinical) OUH - Research Group Inherited Cancer (ous-research.no)
 
 08.jun:
-* **1430 FoU talk**: Vessela Kristensen /Xavier Tekpli /Nina  Iversen (FoU)
-* **1515 germ line genetics talk**: TBA	
+* 14.30 Speaker: Christian Carrizosa. Title: “An overview of the genetic variant classification data at AMG”
+* 15.15 Speaker: Kristoffer Søberg. Title: “Clinical and molecular description of a case of late-onset Krabbe disease”
 
 17.aug:
 * 14.30 Speaker: Xuan Jiang. Title: “Human cytomegalovirus: a neglected pathogen with a significant impact on public health”
