@@ -26,9 +26,33 @@ If you want to get updates of when the seminars will take place, sign up for the
 * **1430 Fou talk**: Eirik Frengen / Doriana Misceo
 * **1515 Cancer genetics talk**: TBA
 
+14.30-15.00
+Speaker: Oddmund Nordgaard
+A presentation about his research on pancreatic cancer
+Chair: Eli Marie Grindedal
+
+15.15-15.45
+Speaker: Anindita Bhattacharya
+
+Title: ''Developing cell based genome editing approach for congenital antithrombin deficiency: a therapeutic prospect''
+Chair: Nina Iversen
+
 02.nov:
 * **1430 germline genetics talk**: TBA
 * **1515 FoU talk**: Benedicte Lie /Marte Viken
+
+14.30-15.00
+Speaker: Mev Dominguez-Valentin
+Title: “ Hereditary and familial cancer: A multidisciplinary platform to develop early diagnostics and personalized cancer prevention.”
+Chair: Lovise Mæhle
+
+Break with cake& coffee – mingling is absolutely mandatory ☺
+
+15.15-15.45
+Speaker: Maria D. Vigeland
+
+Title: “Long-term use of antibiotics is associated with gene expression and DNA methylation changes: results from the AIM study»
+Chair: Benedicte Lie
 
 07.des:
 * **1430 FoU talk**: Srdjan Djurovic /Tim Hughes / Ida Sønderby
