@@ -46,7 +46,6 @@ Speaker: Mev Dominguez-Valentin
 Title: “ Hereditary and familial cancer: A multidisciplinary platform to develop early diagnostics and personalized cancer prevention.”
 Chair: Lovise Mæhle
 
-Break with cake& coffee – mingling is absolutely mandatory ☺
 
 15.15-15.45
 Speaker: Maria D. Vigeland
